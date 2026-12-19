@@ -178,6 +178,22 @@ Every visual item renders in 9:16 (1080×1920) and 16:9 (1920×1080) from the sa
 being rebuilt. 9:16 is the primary cut and 16:9 the second, and they are the same film, so a shot
 that only works in one of them is a failed shot.
 
+### One build, two formats
+
+The work is done once. The format is a setting on that one build, not a second job. **This supersedes
+any reading of "two renders" as two pieces of work:** there is no 16:9 version to build alongside the
+9:16 one, and no second pass to re-do by hand.
+
+1. **One scene, one build.** The aspect ratio is a parameter, not a second job. Change the setting and
+   the same scene renders the other format.
+2. **The frame is filled by composing for it.** The camera moves, the framing changes, elements are
+   placed by the ratio. Nothing is scaled non-uniformly to fit.
+3. **Never letterbox, never pillarbox, never stretch, never squash.** If an element does not fit the
+   wide frame, it is repositioned, or the camera moves back. It is not distorted into the frame.
+
+Render it so it fills the screen in 16:9 as well, but do not stretch it: no stretching, no
+compressing. The elements have to be rendered properly for the format, not distorted into it.
+
 ### The framing rule
 
 **Fit the subject's height to the frame height, with a small margin, and let the width crop.** In
