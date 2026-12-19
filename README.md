@@ -15,4 +15,8 @@ narration, about one minute forty seconds.
   move over the temple compound. It shows the geometry, the signage and the repetition working, and
   it shows what is still missing: it has no photographic insert anywhere.
 
-Everything in `samples/` is our own render. There is no third-party footage in this repository.
+Everything in `samples/` is our own render. There is no third-party footage in the working tree.
+
+**History note.** Two third-party reference videos appear in the first two commits only. They were
+removed from the working tree and the history was deliberately left alone. This repository must not
+be made public: publish a clean copy made from the current working tree instead.
