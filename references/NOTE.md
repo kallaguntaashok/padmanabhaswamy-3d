@@ -1,22 +1,24 @@
-# No sample imagery is supplied, on purpose
+# What these are
 
-This folder is empty of images and that is deliberate. No frames, no stills and no previous render go
-in here. The next tool is meant to imagine and build the film from the written rules in `BRIEF.md`
-and from the real place, not to copy someone else's render or match a picture it was handed.
+Seventeen frames, 1080×1920, generated as images from our own direction. `FRAME-MAP.md` says which
+shots of the list each one covers.
 
-So the reference is: `BRIEF.md` for the look, the colour and the conditions; the survey in
-`renderer/styles/padmanabhaswamy-toy/SURVEY.md` for where everything really sits and how big it is;
-and the real temple itself for anything else. There is nothing here to imitate.
+**They are the reference for composition, camera height, density and what each shot contains.** Use
+them for that: where the camera stands, how much of the frame the subject takes, how many figures are
+in a street, what a chamber shot looks like from above.
 
-## The tower warning, which does carry over
+**They are not plates.** Nothing here is cut into the film. Every shot is built.
 
-The scene's tower is wrong. The geometry in `renderer/styles/padmanabhaswamy-toy/index.html` builds a
-stepped, pagoda-like form: tiered with upturned eaves and a pagoda silhouette. A Dravidian gopuram is
-not that. It is a square, tapering, storeyed tower with straight-sided tiers, horizontal cornices and
-carved bands, and a barrel-vaulted or domed crown.
+**Take the composition and staging from them, not the tower's shape.** The temple architecture in them
+is not yet right: the tower form reads closer to a pagoda than to a Dravidian gopuram. A Dravidian
+gopuram is a square, tapering, storeyed tower with straight-sided tiers, horizontal cornices and
+carved bands, and a barrel-vaulted or domed crown. That correction still has to be made.
 
-Rebuild it before anything is rendered from this repository, and do not treat the current tower as the
-look. The earlier set of frames was withdrawn for exactly this fault.
+## The renderer's tower has the same fault
+
+The geometry in `renderer/styles/padmanabhaswamy-toy/index.html` builds the same stepped, pagoda-like
+form. Rebuild it as a Dravidian gopuram before anything is rendered from this repository, and do not
+treat the current tower as the look.
 
 The one photograph the scene pastes into the set is credited in
 `renderer/styles/padmanabhaswamy-toy/CREDITS.md`.

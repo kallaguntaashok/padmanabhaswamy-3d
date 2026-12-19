@@ -1,7 +1,7 @@
 # పద్మనాభస్వామి గుడి — the vaults film. Build brief.
 
-This repository is the whole job. One page that shows a render running, this brief, and the renderer
-itself. Nothing from the previous cut is in
+This repository is the whole job. One page that shows a render running, this brief, the frames the
+look is built toward, and the renderer itself. Nothing from the previous cut is in
 here: no earlier renders, no stills, no previous film output. Build it new.
 
 > **Build ten seconds first. Do not build the whole film.**
@@ -78,21 +78,23 @@ above, it does not go in the film.
 - **Nothing from the previous cut.** No earlier render, still, contact sheet or clip is to be reused
   as footage, and no frame of ours is a plate to be cut into the film. Every shot is built.
 
-## The reference images are pending a corrected rebuild
+## The frames are the reference
 
-`references/` holds one note and no images, and that is on purpose. **No sample imagery is supplied:**
-build the film from the written rules in this file and from the real place, rather than copying
-someone else's render or matching a picture you were handed.
+`references/` holds seventeen frames of our own, 1080×1920, generated as images from our direction,
+with `references/FRAME-MAP.md` saying which shots of the list each one covers.
 
-The previous set of frames was withdrawn on 19 December 2026 because the tower in them read as a
-Chinese or Tibetan pagoda, tiered with upturned eaves, rather than a Dravidian gopuram: a square,
-tapering, storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a
-barrel-vaulted or domed crown. A tool following those frames would have reproduced the mistake.
+**They are the reference for composition, camera height, density and what each shot contains.** Build
+from them for that.
 
-**The renderer carries the same fault.** The tower geometry in
-`renderer/styles/padmanabhaswamy-toy/index.html` currently builds a stepped, pagoda-like form. It has
-to be rebuilt as a Dravidian gopuram before anything is rendered from this repository. Until it is,
-the look is the words in this file and nothing else. See `references/NOTE.md`.
+Two things to hold on to while reading them:
+
+- **They are not plates.** Nothing in `references/` is cut into the film. Every shot is built.
+- **Take the staging, not the tower's shape.** The temple architecture in these frames is not yet
+  right: the tower reads closer to a pagoda than to a Dravidian gopuram, which is a square, tapering,
+  storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a barrel-vaulted
+  or domed crown. **The renderer's own tower has the same fault**: the geometry in
+  `renderer/styles/padmanabhaswamy-toy/index.html` builds the same stepped, pagoda-like form and has
+  to be rebuilt before anything is rendered from this repository. See `references/NOTE.md`.
 
 ## The narration, as text, with its timings
 
