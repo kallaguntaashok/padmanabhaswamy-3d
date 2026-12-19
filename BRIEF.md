@@ -21,14 +21,18 @@ one door nobody has opened. The audience is Telugu-speaking, watching on a phone
   a hard requirement, not a preference.
 - **Narration-led.** The voice carries the film. The picture illustrates it, one shot per sentence or
   half-sentence.
-- **Length: the recorded narration runs 3:15.52.** An earlier brief set a target of about 1:40 with
-  20 to 25 shots. Those two numbers disagree, and the difference is a decision for the owner, not for
-  the renderer: either the script is cut to about a minute forty, or the film runs to the narration.
-  Settle it before a full render. The ten-second sample is unaffected.
+- **Length: 2 minutes 36.4 seconds.** That is the narration in `narration/narration.m4a`, eleven
+  units, and it is the film's length. Every visual is timed to it.
 
 ## Conditions and limits
 
 These are the owner's rules and they are not negotiable by the renderer.
+
+- **`index.html` opens first.** It is the page he looks at: it shows the render progressing step by
+  step, which shot, which frame, how much is done, how much is left, and the state of every shot.
+- **The narration is the spine.** The visuals are timed to it, never the other way round.
+- **The story and the narration are matched to the 3D model, not the reverse.** The model is built to
+  serve the line.
 
 ### Documented versus legend — keep this line sharp
 
@@ -76,11 +80,14 @@ above, it does not go in the film.
 
 ## The reference images are pending a corrected rebuild
 
-`references/` holds one note and no images. The previous set of frames was withdrawn on 19 December
-2026 because the tower in them read as a Chinese or Tibetan pagoda, tiered with upturned eaves,
-rather than a Dravidian gopuram: a square, tapering, storeyed tower with straight-sided tiers,
-horizontal cornices and carved bands, and a barrel-vaulted or domed crown. A tool following those
-frames would reproduce the mistake, so they are not a specification for anything.
+`references/` holds one note and no images, and that is on purpose. **No sample imagery is supplied:**
+build the film from the written rules in this file and from the real place, rather than copying
+someone else's render or matching a picture you were handed.
+
+The previous set of frames was withdrawn on 19 December 2026 because the tower in them read as a
+Chinese or Tibetan pagoda, tiered with upturned eaves, rather than a Dravidian gopuram: a square,
+tapering, storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a
+barrel-vaulted or domed crown. A tool following those frames would have reproduced the mistake.
 
 **The renderer carries the same fault.** The tower geometry in
 `renderer/styles/padmanabhaswamy-toy/index.html` currently builds a stepped, pagoda-like form. It has
@@ -89,25 +96,26 @@ the look is the words in this file and nothing else. See `references/NOTE.md`.
 
 ## The narration, as text, with its timings
 
-This is the spine of the film. Every visual is timed to it, not the other way round. The narration
-was recorded as eleven units, 3:15.52 in total; a unit may be cut into several shots, and the audio
-is continuous within a unit. The machine-readable form is
-`renderer/scenes/padmanabhaswamy/timings.json`, which is what the scene reads at render time. No
-audio file is in this repository: the recording is held outside it.
+This is the spine of the film. Every visual is timed to it, not the other way round. The narration is
+one file, `narration/narration.m4a`: eleven units, 2:36.4 in total, 24 kHz mono AAC. A unit may be
+cut into several shots, and the audio is continuous within a unit. The machine-readable form is
+`renderer/styles/padmanabhaswamy-toy/timings.json`, rescaled from the earlier long recording by
+dividing every start and duration by 1.25; the unit order and the boundaries are unchanged, and the
+last unit still ends at the total.
 
 | # | beat | starts at (s) | duration (s) | Telugu line |
 |---|------|---------------|--------------|-------------|
-| 01 | hook | 0.00 | 15.24 | తిరువనంతపురంలో ఒక గుడి ఉంది. నేల కింద ఆరు గదులు. ఐదు తెరిచి లెక్కపెట్టారు. ఆరోది మాత్రం ఎప్పుడూ తెరవలేదు అని జనం చెప్పుకుంటారు. అది నిజమా? |
-| 02 | temple | 15.24 | 23.44 | పేరు శ్రీ పద్మనాభస్వామి గుడి. పాత కోట గోడల లోపల, ఊరి మధ్యలో. ఇక్కడ దేవుడు ఆదిశేషుడి మీద పడుకున్న విష్ణువు. విగ్రహం పద్దెనిమిది అడుగులు. మూడు ద్వారాల నుంచి దర్శనం. గర్భగుడి చుట్టూ, దాని లోపలా, నేల కిందా ఆ ఆరు గదులు. |
-| 03 | order | 38.68 | 21.32 | రెండు వేల పదకొండులో, ఈ గుడిని ఎవరు నిర్వహించాలనే వివాదం కోర్టుకు వెళ్లింది. అప్పుడు సుప్రీంకోర్టు ఒక ఆదేశం ఇచ్చింది. గదులు తెరవండి, లోపల ఉన్నది లెక్కపెట్టండి, మళ్లీ మూసేయండి. దోచుకోవడానికి కాదు. లెక్క రాసుకోవడానికి. |
-| 04 | hidden room | 60.00 | 26.72 | జూన్ ముప్పై, రెండు వేల పదకొండు. A గదిలో మొదట చూసినప్పుడు దాదాపు ఖాళీ. తర్వాత నేల మీది రాతి పలక ఎత్తారు. కింద మెట్లు. మెట్ల కింద ఇంకో గది. అందులో వెయ్యిన్ని దాటి బంగారు గొలుసులు, మూడు కిరీటాలు, బంగారు విగ్రహం, నాణేల సంచులు. ఇది కోర్టు కమిటీ రాసిన లెక్క. |
-| 05 | other chambers | 86.72 | 16.96 | మిగిలిన గదుల్లో పెద్ద కథలు లేవు. పూజకు కావాల్సిన పాత్రలు, దీపాలు, కిరీటాలు. C గదిలో బంగారు కుండలు ఉన్నాయని ఒక నివేదిక అప్పుడు చెప్పింది. ఆ లెక్క కూడా అధికారికం కాదు. |
-| 06 | iron door | 103.68 | 19.20 | B గది నైరుతి మూల. జూన్ ఇరవై తొమ్మిదిన బయటి తలుపు తెరిచారు. లోపల వెండి పాత్రలు. ఆ తర్వాత మందపాటి ఇనుప తలుపు. దాన్ని దాటలేకపోయారు. ఆ నివేదిక అక్కడితో ఆగిపోయింది. |
-| 07 | register and family | 122.88 | 27.52 | కానీ ఈ గది మీద ఒక విషయం బయటకు వచ్చింది. కోర్టు నియమించిన ఆడిటర్ వినోద్ రాయ్, గుడి రిజిస్టర్లు చూసి చెప్పారు. తొంభై నుంచి రెండు వేల రెండు వరకు, B బయటి తలుపు కనీసం ఏడుసార్లు తెరిచారు అని. రాజకుటుంబం చెప్పేది వేరే. బయటి గది మాత్రమే తెరిచాం, లోపలి గది ఎప్పుడూ తెరవలేదు అని. ఇద్దరూ తమదే నిజమని చెప్తున్నారు. |
-| 08 | stories | 150.40 | 12.96 | ఈ గది గురించి కథలూ ఉన్నాయి. పాములు కాపలా ఉన్నాయని కొందరంటారు. తెరిస్తే ప్రమాదం అని కొందరంటారు. అవి నిజమా కాదా అని నేను చెప్పను. |
-| 09 | question | 163.36 | 5.84 | మరి నిజం ఏంటి? రెండూ మీ ముందు పెడుతున్నాను. కాలమే చెబుతుంది. |
-| 10 | number and decision | 169.20 | 15.68 | మీరు విన్న లక్ష కోట్లు వార్తాపత్రికల అంచనా. అధికారిక విలువ ఇంతవరకూ రాలేదు. ఈ గది తెరవాలా వద్దా అనేది ఇప్పుడు గుడి కమిటీల చేతుల్లో. ఇంతవరకూ నిర్ణయం లేదు. |
-| 11 | close | 184.88 | 10.64 | B లో ఏముందో నమోదు లేదు. మిగతాది ప్రజలు చెప్పుకునే మాటలు. నిజం తెలిసే రోజు వరకు, ఇంతే. |
+| 01 | hook | 0.00 | 12.19 | తిరువనంతపురంలో ఒక గుడి ఉంది. నేల కింద ఆరు గదులు. ఐదు తెరిచి లెక్కపెట్టారు. ఆరోది మాత్రం ఎప్పుడూ తెరవలేదు అని జనం చెప్పుకుంటారు. అది నిజమా? |
+| 02 | temple | 12.19 | 18.75 | పేరు శ్రీ పద్మనాభస్వామి గుడి. పాత కోట గోడల లోపల, ఊరి మధ్యలో. ఇక్కడ దేవుడు ఆదిశేషుడి మీద పడుకున్న విష్ణువు. విగ్రహం పద్దెనిమిది అడుగులు. మూడు ద్వారాల నుంచి దర్శనం. గర్భగుడి చుట్టూ, దాని లోపలా, నేల కిందా ఆ ఆరు గదులు. |
+| 03 | order | 30.94 | 17.06 | రెండు వేల పదకొండులో, ఈ గుడిని ఎవరు నిర్వహించాలనే వివాదం కోర్టుకు వెళ్లింది. అప్పుడు సుప్రీంకోర్టు ఒక ఆదేశం ఇచ్చింది. గదులు తెరవండి, లోపల ఉన్నది లెక్కపెట్టండి, మళ్లీ మూసేయండి. దోచుకోవడానికి కాదు. లెక్క రాసుకోవడానికి. |
+| 04 | hidden room | 48.00 | 21.38 | జూన్ ముప్పై, రెండు వేల పదకొండు. A గదిలో మొదట చూసినప్పుడు దాదాపు ఖాళీ. తర్వాత నేల మీది రాతి పలక ఎత్తారు. కింద మెట్లు. మెట్ల కింద ఇంకో గది. అందులో వెయ్యిన్ని దాటి బంగారు గొలుసులు, మూడు కిరీటాలు, బంగారు విగ్రహం, నాణేల సంచులు. ఇది కోర్టు కమిటీ రాసిన లెక్క. |
+| 05 | other chambers | 69.38 | 13.57 | మిగిలిన గదుల్లో పెద్ద కథలు లేవు. పూజకు కావాల్సిన పాత్రలు, దీపాలు, కిరీటాలు. C గదిలో బంగారు కుండలు ఉన్నాయని ఒక నివేదిక అప్పుడు చెప్పింది. ఆ లెక్క కూడా అధికారికం కాదు. |
+| 06 | iron door | 82.95 | 15.36 | B గది నైరుతి మూల. జూన్ ఇరవై తొమ్మిదిన బయటి తలుపు తెరిచారు. లోపల వెండి పాత్రలు. ఆ తర్వాత మందపాటి ఇనుప తలుపు. దాన్ని దాటలేకపోయారు. ఆ నివేదిక అక్కడితో ఆగిపోయింది. |
+| 07 | register and family | 98.31 | 22.02 | కానీ ఈ గది మీద ఒక విషయం బయటకు వచ్చింది. కోర్టు నియమించిన ఆడిటర్ వినోద్ రాయ్, గుడి రిజిస్టర్లు చూసి చెప్పారు. తొంభై నుంచి రెండు వేల రెండు వరకు, B బయటి తలుపు కనీసం ఏడుసార్లు తెరిచారు అని. రాజకుటుంబం చెప్పేది వేరే. బయటి గది మాత్రమే తెరిచాం, లోపలి గది ఎప్పుడూ తెరవలేదు అని. ఇద్దరూ తమదే నిజమని చెప్తున్నారు. |
+| 08 | stories | 120.33 | 10.37 | ఈ గది గురించి కథలూ ఉన్నాయి. పాములు కాపలా ఉన్నాయని కొందరంటారు. తెరిస్తే ప్రమాదం అని కొందరంటారు. అవి నిజమా కాదా అని నేను చెప్పను. |
+| 09 | question | 130.70 | 4.67 | మరి నిజం ఏంటి? రెండూ మీ ముందు పెడుతున్నాను. కాలమే చెబుతుంది. |
+| 10 | number and decision | 135.37 | 12.54 | మీరు విన్న లక్ష కోట్లు వార్తాపత్రికల అంచనా. అధికారిక విలువ ఇంతవరకూ రాలేదు. ఈ గది తెరవాలా వద్దా అనేది ఇప్పుడు గుడి కమిటీల చేతుల్లో. ఇంతవరకూ నిర్ణయం లేదు. |
+| 11 | close | 147.91 | 8.51 | B లో ఏముందో నమోదు లేదు. మిగతాది ప్రజలు చెప్పుకునే మాటలు. నిజం తెలిసే రోజు వరకు, ఇంతే. |
 
 ## The look
 
@@ -334,3 +342,6 @@ finishes, which took about 46 seconds when measured.
    longer than about 7.5 seconds.
 7. **Ten seconds first.** The first ten seconds are rendered and approved before anything else is
    built.
+8. **Sample stills per render.** For every ten seconds rendered, hand back two or three stills taken
+   from the rendered frames, not from a viewport and not re-rendered specially, so the look can be
+   judged before the whole film is rendered.
