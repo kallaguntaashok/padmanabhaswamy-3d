@@ -112,6 +112,38 @@ no cuts on the beat.
 *In our frames.* The proof shot is one slow move over the compound from beginning to end, and the
 stills are frames from moves like it. If a move can be noticed as a move, it is too fast.
 
+## How to build it
+
+The seventeen frames in `samples/frames/` are the visual specification. Build the rendering from those
+images, not from the video in `samples/`: the video is one moving example, the frames are the
+standard. The six rules above say what those frames are doing.
+
+Two rules apply to every step below.
+
+- **This is a rendered film, not a slideshow.** Every shot is real 3D that moves: the camera moves,
+  and something inside the frame moves too, the crowd walking, buses, water, lamps. A still image
+  with a slow push over it is not acceptable as a shot.
+- **Build every object the reference frames show.** Plain boxes are not enough.
+
+Then, in this order:
+
+1. **Read the narration script first.** `narration/SCRIPT.md` has the eleven lines with their measured
+   durations, and `narration/narration-master.wav` is the recording. The audio is the spine: every
+   shot is timed to one line of it, and the shot list follows the lines, not the other way round.
+2. **Build the place before the shots.** Get the real layout from OpenStreetMap: the compound, the
+   East Fort wall, Padmatheertha, the street and the blocks outside the wall, everything in metres.
+   The measured ids and sizes are recorded in the render repository, `kallaguntaashok/instinct-3d`.
+3. **Build every object as a reusable part**, and take the list from the reference frames rather than
+   from imagination: the compound wall, the corridor ring, the sanctum, the tiers of the tower, the
+   gate, the tank with its stone steps, the street, the shopfronts, the houses, buses, trees, lamp
+   posts, flags, and one crowd figure instanced hundreds of times.
+4. **Give each kind of thing its own colour**, so it is identifiable at phone size without reading
+   anything: gold and ochre for the temple only, cream and terracotta for houses, blue-grey for
+   shops, one single colour for the crowd.
+5. **Light it flat and even.** No dramatic shadows.
+6. **Then the camera.** One move per shot, slow.
+7. **Signage and captions last**, placed by the ratio variable.
+
 ## Both aspect ratios come off one scene (hard requirement)
 
 Every visual item must render in both 9:16 (1080×1920) and 16:9 (1920×1080) from the same scene,
