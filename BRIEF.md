@@ -159,14 +159,25 @@ that only works in one of them is a failed shot.
 is the same size in both ratios: 9:16 fills top to bottom, and 16:9 shows more of the town either
 side of it.
 
-**What is wrong in the shipped code.** `fitDistance()` in
-`renderer/styles/padmanabhaswamy-toy/index.html` returns
-`Math.max(halfW / tan(hfov / 2), halfH / tan(vfov / 2))`: the maximum of a width fit and a height
-fit. In a tall frame the width fit wins, the camera pulls back, and the subject lands at about half
-the frame height with empty margins above and below. That is the "it does not fill the scene" the
-owner saw. The fix is one line: fit the height and let the width crop, `halfH / tan(vfov / 2)` times
-a margin of about 1.04. It is **not** applied here, because `renderer/` is shipped exactly as it ran
-tonight. Apply it, then run the test below.
+**What was wrong, and what is now in the code.** `fitDistance()` in
+`renderer/styles/padmanabhaswamy-toy/index.html` used to return
+`Math.max(halfW / tan(hfov / 2), halfH / tan(vfov / 2))`, the maximum of a width fit and a height
+fit. In a tall frame the horizontal field of view is narrow, so the width fit won, the camera pulled
+back, and the subject landed at about half the frame height with empty margins above and below. That
+was the "it does not fill the scene" the owner saw. It now fits the height and lets the width crop:
+`halfH / tan(vfov / 2)` times a margin of 1.04.
+
+What that changes, worked out on paper from the scene's own numbers (26° vertical field of view):
+
+| Shot | Ratio | Before | After |
+| --- | --- | --- | --- |
+| 01, the approach street | 9:16 | 225 m back, subject 100% of frame height, 58 m of width visible | 234 m back, 96% of height, 61 m of width |
+| 01, the approach street | 16:9 | 225 m back, 100% of height, 185 m of width | 234 m back, 96% of height, 192 m of width |
+| 02, the compound from above | 9:16 | **1579 m back, subject 49% of height**, 410 m of width | **802 m back, 96% of height**, 208 m of width, sides cropped |
+| 02, the compound from above | 16:9 | 771 m back, 100% of height, 633 m of width | 802 m back, 96% of height, 658 m of width |
+
+So 9:16 now fills top to bottom, and 16:9 carries the same subject at the same size with more of the
+town either side. Those are arithmetic, not rendered frames: run the test below on real pixels.
 
 ### The acceptance test, measured, not assumed
 

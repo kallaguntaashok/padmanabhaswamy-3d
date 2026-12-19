@@ -424,9 +424,13 @@ function shotAt(t) {
 }
 
 function fitDistance(aspect, halfW, halfH) {
+  // Fit the subject's HEIGHT to the frame height, with a small margin, and let the width crop.
+  // Taking the max of a width fit and a height fit pulls the camera back in a tall frame, because
+  // the horizontal field of view is narrow there, and leaves the subject at about half the frame
+  // height with empty margins above and below. Height-fit keeps the subject the same size in both
+  // ratios: 9:16 fills top to bottom with the sides cropped, 16:9 shows more of the town either side.
   const vfov = (VFOV * Math.PI) / 180;
-  const hfov = 2 * Math.atan(Math.tan(vfov / 2) * aspect);
-  return Math.max(halfW / Math.tan(hfov / 2), halfH / Math.tan(vfov / 2));
+  return (halfH / Math.tan(vfov / 2)) * 1.04;
 }
 
 function pose(t) {
