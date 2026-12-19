@@ -1,32 +1,58 @@
 # padmanabhaswamy-3d
 
-A style and build brief for the 3D look of the Padmanabhaswamy vaults film: a Telugu YouTube
-piece about the sealed chambers under the temple in Thiruvananthapuram, vertical 9:16, led by
-narration, about one minute forty seconds.
+The home of the Padmanabhaswamy vaults film. One repository: the brief, the frames, the narration,
+the render code and the studio page that shows the render happening.
 
-- **[BRIEF-3D.md](BRIEF-3D.md)** — the brief. Read this first. It is the deliverable; the frames
-  and the proof shot exist to illustrate it.
-- **[PIPELINE.md](PIPELINE.md)** — what the films are actually rendered with, what that buys and
-  what it costs, and what a 3D artist needs in order to pick it up.
-- **`samples/frames/`** — seventeen stills from our own scene at 1080×1920, the exterior and crowd,
-  the route, the five chamber interiors, the sealed door, and five single objects shot alone on a
-  plain ground. These are the look we are building toward.
-- **[samples/FRAME-MAP.md](samples/FRAME-MAP.md)** — which frame covers which shot of the 48-shot
-  list, and one line on what each one shows.
-- **`samples/current-proof-shot.mp4`** — six seconds of our own work in progress, a single camera
-  move over the temple compound. It shows the geometry, the signage and the repetition working, and
-  it shows what is still missing: it has no photographic insert anywhere.
+**The studio page: https://kallaguntaashok.github.io/padmanabhaswamy-3d/studio/**
 
-The narration is in `narration/`: `narration-master.wav` (the real recording, eleven units joined,
-3:15.52, 24 kHz mono), `narration-125.wav` (the same at 1.25 speed, 2:36.4) and `SCRIPT.md` (the
-eleven units with their measured durations and the Telugu lines). The audio is the spine of the
-film; every visual is timed to it.
+## Where everything is
 
-**First deliverable: ten seconds, not the whole film.** See the rule at the top of BRIEF-3D.md.
-Render the first ten seconds as a sample and hand that back for approval before building the rest.
+| What | Where |
+| --- | --- |
+| The brief. Read this first. | [`BRIEF-3D.md`](BRIEF-3D.md) |
+| The look, in seventeen frames | [`samples/frames/`](samples/frames) and [`samples/FRAME-MAP.md`](samples/FRAME-MAP.md), which says which shots each frame covers |
+| The proof shot, six seconds of our own work | `samples/current-proof-shot.mp4` |
+| The narration, and its script with the measured unit table | [`narration/`](narration) |
+| How these films are rendered, what that buys and what it costs | [`PIPELINE.md`](PIPELINE.md) |
+| The render code: the frame-by-frame renderer, the runtime, the vendored three.js | [`film/`](film) |
+| The scene: the `PLAN` shot list and the geometry | [`film/scenes/padmanabhaswamy/`](film/scenes/padmanabhaswamy) |
+| The studio page: render status and the style board | [`studio/`](studio) |
 
-Everything in `samples/` is our own render. There is no third-party footage in the working tree.
+`studio/README.md` covers the status script, the `status.json` contract and the one line the render
+loop needs. `film/DEPENDENCIES.md` covers what the renderer needs installed.
 
-**History note.** Two third-party reference videos appear in the first two commits only. They were
-removed from the working tree and the history was deliberately left alone. This repository must not
-be made public: publish a clean copy made from the current working tree instead.
+## The state of the look, said plainly
+
+The compound's layout is real, measured from OpenStreetMap. The look is still being corrected, so the
+two frames on the studio page are work in progress and not the final frames.
+
+## The scene does not run from this repository yet
+
+`film/scenes/padmanabhaswamy/` holds the scene, copied here so the work is in one place. It was
+written to run inside `kallaguntaashok/instinct-3d`, against that repository's server root, and it
+reaches outside its own folder by absolute path: the render runtime, the narration timings, three.js,
+the postprocessing addons and one npm geometry helper. Ten paths in all, listed in
+[`film/scenes/padmanabhaswamy/NOTE.md`](film/scenes/padmanabhaswamy/NOTE.md).
+
+So the runnable copy is still the one in `instinct-3d`, which is what the current frames were
+rendered from. To make this one run, those ten paths get rewritten against `film/`'s layout and
+`npm install` runs in `film/`. That is a small job, but it needs a render to prove it, so it has not
+been done blind.
+
+## Running it
+
+- **The studio page** needs nothing: open `studio/index.html`, or use the live URL above. It is one
+  static file with inline CSS and JS.
+- **The renderer** lives in `film/`. Install its dependencies with `npm install` in that folder, then
+  use the scripts in `film/package.json` (`render`, `readcheck`, `serve`).
+
+## What this repository replaces
+
+`kallaguntaashok/padmanabhaswamy-film` and `kallaguntaashok/padmanabhaswamy-studio` are superseded by
+this one. Both have been left exactly as they were, with their history intact. **They should be
+deleted once Ashok agrees**, and nothing else depends on them.
+
+## The rule at the top of the brief
+
+Build ten seconds first. Render the first ten seconds as a sample and hand that back for approval
+before building the other forty shots. See the top of `BRIEF-3D.md`.
