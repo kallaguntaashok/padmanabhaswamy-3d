@@ -1,0 +1,298 @@
+# పద్మనాభస్వామి గుడి — the vaults film. Build brief.
+
+This repository is the whole job. One page that shows a render running, this brief, the real
+photographs the look is built from, and the renderer itself. Nothing from the previous cut is in
+here: no earlier renders, no stills, no previous film output. Build it new.
+
+> **Build ten seconds first. Do not build the whole film.**
+>
+> Render the first ten seconds only, as a sample, and hand that back before anything else. The point
+> is to see whether the look follows this brief before anyone spends a day on the other shots.
+> Nothing else gets built until those ten seconds are approved.
+
+## What the film is
+
+A Telugu YouTube piece about the sealed chambers under the Padmanabhaswamy temple in
+Thiruvananthapuram: the six vaults, what was documented, what was found when they opened, and the
+one door nobody has opened. The audience is Telugu-speaking, watching on a phone.
+
+- **Format: vertical 9:16, 1080×1920, primary.** 16:9, 1920×1080, second. Both come off the same
+  scene file, with no rebuilt geometry. See "Both aspect ratios come off one scene" below: this is
+  a hard requirement, not a preference.
+- **Narration-led.** The voice carries the film. The picture illustrates it, one shot per sentence or
+  half-sentence.
+- **Length: the recorded narration runs 3:15.52.** An earlier brief set a target of about 1:40 with
+  20 to 25 shots. Those two numbers disagree, and the difference is a decision for the owner, not for
+  the renderer: either the script is cut to about a minute forty, or the film runs to the narration.
+  Settle it before a full render. The ten-second sample is unaffected.
+
+## Conditions and limits
+
+These are the owner's rules and they are not negotiable by the renderer.
+
+### Documented versus legend — keep this line sharp
+
+Facts are stated as facts, legends as legends. The film never adjudicates which is true; it asks the
+audience, and the voice is "I am putting the facts in front of you". Every number carries its source
+and its date.
+
+**Documented, and may be stated as fact on screen:**
+
+- The Supreme Court order of 2011 to open, inventory and reseal the chambers.
+- The opening of the chambers on 29 and 30 June 2011.
+- The court committee's inventory: more than a thousand gold chains, three crowns, a gold image,
+  sacks of coins, found under the slab in chamber 1.
+- Silver vessels found inside the outer door of chamber 2, and the iron door beyond which the
+  inventory did not proceed.
+- The auditor Vinod Rai's reading of the temple registers: the outer door of chamber 2 opened at
+  least seven times between 1990 and 2002.
+- The royal family's contrary statement that only the outer room was opened.
+- That no official valuation of the contents has been published.
+
+**Legend, and must be labelled as such or attributed on screen:**
+
+- That chamber 2 has never been opened at all. This is what people say; the registers say otherwise,
+  and the film shows both.
+- Snakes guarding the chamber, and disaster following anyone who opens it.
+- The one lakh crore figure. It is a newspaper estimate, not a valuation.
+
+**Never invent:** a number of tonnes or kilograms of gold, a valuation, a date of a decision, the
+contents of chamber 2, or the identity of anyone inside the sanctum. If a fact is not in the lists
+above, it does not go in the film.
+
+### The other limits
+
+- **No red anywhere.** Not in the temple compound and not in the town. The temple is white and gold
+  and is the only warm thing in the frame. Houses are cream and stone with grey or slate roofs, shops
+  are a darker blue-grey, and the crowd is one single colour.
+- **Text budget.** No more than about 20 percent of the runtime may be text or document cards.
+  Everything else is a built visual. Signage that lives inside the set is not a card and does not
+  count against the budget.
+- **Rights.** `references/CREDITS.md` gives the author, licence and Commons page for every
+  photograph in `references/`. Two of the four are CC BY-SA, so anything derived from them carries
+  the same licence and must credit the author. Do not add an image whose licence is not recorded.
+- **Nothing from the previous cut.** No earlier render, still, contact sheet or clip is to be reused
+  as footage. The frames in `references/` are photographs of the real temple, not our output.
+
+## The narration, as text, with its timings
+
+This is the spine of the film. Every visual is timed to it, not the other way round. The narration
+was recorded as eleven units, 3:15.52 in total; a unit may be cut into several shots, and the audio
+is continuous within a unit. The machine-readable form is
+`renderer/scenes/padmanabhaswamy/timings.json`, which is what the scene reads at render time. No
+audio file is in this repository: the recording is held outside it.
+
+| # | beat | starts at (s) | duration (s) | Telugu line |
+|---|------|---------------|--------------|-------------|
+| 01 | hook | 0.00 | 15.24 | తిరువనంతపురంలో ఒక గుడి ఉంది. నేల కింద ఆరు గదులు. ఐదు తెరిచి లెక్కపెట్టారు. ఆరోది మాత్రం ఎప్పుడూ తెరవలేదు అని జనం చెప్పుకుంటారు. అది నిజమా? |
+| 02 | temple | 15.24 | 23.44 | పేరు శ్రీ పద్మనాభస్వామి గుడి. పాత కోట గోడల లోపల, ఊరి మధ్యలో. ఇక్కడ దేవుడు ఆదిశేషుడి మీద పడుకున్న విష్ణువు. విగ్రహం పద్దెనిమిది అడుగులు. మూడు ద్వారాల నుంచి దర్శనం. గర్భగుడి చుట్టూ, దాని లోపలా, నేల కిందా ఆ ఆరు గదులు. |
+| 03 | order | 38.68 | 21.32 | రెండు వేల పదకొండులో, ఈ గుడిని ఎవరు నిర్వహించాలనే వివాదం కోర్టుకు వెళ్లింది. అప్పుడు సుప్రీంకోర్టు ఒక ఆదేశం ఇచ్చింది. గదులు తెరవండి, లోపల ఉన్నది లెక్కపెట్టండి, మళ్లీ మూసేయండి. దోచుకోవడానికి కాదు. లెక్క రాసుకోవడానికి. |
+| 04 | hidden room | 60.00 | 26.72 | జూన్ ముప్పై, రెండు వేల పదకొండు. A గదిలో మొదట చూసినప్పుడు దాదాపు ఖాళీ. తర్వాత నేల మీది రాతి పలక ఎత్తారు. కింద మెట్లు. మెట్ల కింద ఇంకో గది. అందులో వెయ్యిన్ని దాటి బంగారు గొలుసులు, మూడు కిరీటాలు, బంగారు విగ్రహం, నాణేల సంచులు. ఇది కోర్టు కమిటీ రాసిన లెక్క. |
+| 05 | other chambers | 86.72 | 16.96 | మిగిలిన గదుల్లో పెద్ద కథలు లేవు. పూజకు కావాల్సిన పాత్రలు, దీపాలు, కిరీటాలు. C గదిలో బంగారు కుండలు ఉన్నాయని ఒక నివేదిక అప్పుడు చెప్పింది. ఆ లెక్క కూడా అధికారికం కాదు. |
+| 06 | iron door | 103.68 | 19.20 | B గది నైరుతి మూల. జూన్ ఇరవై తొమ్మిదిన బయటి తలుపు తెరిచారు. లోపల వెండి పాత్రలు. ఆ తర్వాత మందపాటి ఇనుప తలుపు. దాన్ని దాటలేకపోయారు. ఆ నివేదిక అక్కడితో ఆగిపోయింది. |
+| 07 | register and family | 122.88 | 27.52 | కానీ ఈ గది మీద ఒక విషయం బయటకు వచ్చింది. కోర్టు నియమించిన ఆడిటర్ వినోద్ రాయ్, గుడి రిజిస్టర్లు చూసి చెప్పారు. తొంభై నుంచి రెండు వేల రెండు వరకు, B బయటి తలుపు కనీసం ఏడుసార్లు తెరిచారు అని. రాజకుటుంబం చెప్పేది వేరే. బయటి గది మాత్రమే తెరిచాం, లోపలి గది ఎప్పుడూ తెరవలేదు అని. ఇద్దరూ తమదే నిజమని చెప్తున్నారు. |
+| 08 | stories | 150.40 | 12.96 | ఈ గది గురించి కథలూ ఉన్నాయి. పాములు కాపలా ఉన్నాయని కొందరంటారు. తెరిస్తే ప్రమాదం అని కొందరంటారు. అవి నిజమా కాదా అని నేను చెప్పను. |
+| 09 | question | 163.36 | 5.84 | మరి నిజం ఏంటి? రెండూ మీ ముందు పెడుతున్నాను. కాలమే చెబుతుంది. |
+| 10 | number and decision | 169.20 | 15.68 | మీరు విన్న లక్ష కోట్లు వార్తాపత్రికల అంచనా. అధికారిక విలువ ఇంతవరకూ రాలేదు. ఈ గది తెరవాలా వద్దా అనేది ఇప్పుడు గుడి కమిటీల చేతుల్లో. ఇంతవరకూ నిర్ణయం లేదు. |
+| 11 | close | 184.88 | 10.64 | B లో ఏముందో నమోదు లేదు. మిగతాది ప్రజలు చెప్పుకునే మాటలు. నిజం తెలిసే రోజు వరకు, ఇంతే. |
+
+## The look
+
+Six rules, and two more set later. They are the whole visual specification.
+
+1. **No red anywhere.** The temple is white and gold and is the only warm thing in the frame. Houses
+   cream and stone with grey or slate roofs, shops a darker blue-grey, the crowd one single colour.
+2. **Not a slideshow.** Every shot is real 3D that moves: the camera moves and something inside the
+   frame moves too. A still with a slow push over it is not a shot. The one exception is the
+   document treatment in the table below.
+3. **Geometry is deliberately simple.** Boxes, cylinders, cones, lathe shapes, simple extrusions. No
+   photoreal surface work, no grime, no surface detail that exists only to look expensive. Nobody
+   mistakes it for a photograph, and that is the point: the craft is not in the model, so time spent
+   sculpting it is time not spent on the shot.
+4. **Detail comes from real photographs pasted into the 3D space.** Shoot or source the photograph,
+   cut it out if it needs a clean edge, put it on a flat plane in the scene with a soft contact
+   shadow, and let the camera drift slowly past it. One photograph per shot is enough. A real object
+   photographed and placed in a modelled room gives the eye somewhere to rest; a modelled version of
+   the same object gives it nothing. Never texture a whole wall with a photograph: place an object.
+5. **Labels are physical signs inside the set, not captions on screen.** A board bolted to a wall, a
+   sign over a machine, a painted numeral on a door, a plaque on a stand. Small Telugu captions may
+   also run, but the signage is what carries the naming.
+6. **Numbers are shown as physical piles with a scale reference.** The pile is the number; one unit
+   of the thing sits in front of the pile, and the shot sits long enough for the audience to do the
+   comparison themselves.
+7. **Scale comes from repetition, not from detail.** Hundreds of identical figures, the same size,
+   the same spacing, no jitter, no random rotation, no variation beyond a small set of colours, plus
+   one lone figure. The moment they differ, the crowd reads as chaos instead of scale.
+8. **The camera is slow.** A dolly forward, a slow drift sideways, a slow orbit of a few degrees.
+   Nothing fast, nothing clever, no cuts on the beat. If a move can be noticed as a move, it is too
+   fast.
+
+### Colour and light
+
+Flat saturated colour, soft even light, no dramatic shadows, a darker ground under bright buildings.
+Small palette: warm stone and gold inside, a pale sky and grey stone outside, one saturated accent
+for metal. Light comes from everywhere at once: no key light, no rim, no long shadow. Keep the
+background simple, sky, flat ground or a dark field, with no clutter behind the subject. One warm
+source per interior set, everything else falling away to black, so the film feels like one world from
+the first frame to the last.
+
+### The owner's standard, in his words
+
+> "We are not asking for everything to be detailed, but the elements have to fill the frame and the
+> look has to come across. A slightly wider, longer view is acceptable if it renders well and gives
+> the design feel."
+
+This is what every frame is judged against. The two rules it implies are the ones a render most often
+fails: the elements fill the frame, and the look comes across without needing a caption to explain it.
+
+## Both aspect ratios come off one scene (hard requirement)
+
+Every visual item renders in 9:16 (1080×1920) and 16:9 (1920×1080) from the same scene, without
+being rebuilt. 9:16 is the primary cut and 16:9 the second, and they are the same film, so a shot
+that only works in one of them is a failed shot.
+
+### The framing rule
+
+**Fit the subject's height to the frame height, with a small margin, and let the width crop.** In
+`c.radius` terms, the camera sits at `radius / tan(vfov / 2)`, times a small margin. Then the subject
+is the same size in both ratios: 9:16 fills top to bottom, and 16:9 shows more of the town either
+side of it.
+
+**What went wrong before.** The camera distance was computed as a width fit, `radius / tan(hfov / 2)`
+where `hfov` is the horizontal field of view. In a 16:9 frame that pulls the camera close and the
+subject overflows the height, which reads as full. In a 9:16 frame the same number pulls the camera
+back, because `hfov` is narrow in a tall frame, and the subject lands at roughly 54 percent of the
+frame height with empty margins above and below. That is the "it does not fill the scene" the owner
+saw. The fix is in `poseFor()` in `renderer/scenes/padmanabhaswamy/index.html` and it is one line.
+
+### The acceptance test, measured, not assumed
+
+Render a frame in 9:16 and measure it. **The subject must fill at least 85 percent of the frame
+height.** Measure on the rendered frame: find the topmost and bottommost pixel of the subject, and
+divide by 1920. If the subject is a wide building, its mass, not its finials, is what fills the
+frame. Do not assume the maths is right because the code looks right, and do not accept a frame
+because the code was changed: look at the pixels.
+
+The second half of the test: render the same shot in 16:9. The subject must still be whole and
+readable, with more of its surroundings visible at the sides, and nothing that carries meaning may
+sit in the part of the frame that only one ratio has.
+
+## Slideshow or render: which treatment
+
+Two treatments, and each shot is one of them. Getting this backwards is the most common failure.
+
+| Shot content | Treatment |
+| --- | --- |
+| The court order of 2011 | **Slideshow.** The document itself, held in frame and moved slowly, no invented 3D around it. |
+| The temple registers that the auditor read | **Slideshow.** The page, or the register as an object, held and moved. |
+| The auditor's report | **Slideshow.** The report, held and moved. |
+| The newspaper estimates of the value | **Slideshow.** The cutting itself, held and moved. |
+| Everything else: the temple, the town, the street, the tank, the chambers, the door, the objects | **Render.** Real 3D that moves: the camera moves and something inside the frame moves too. |
+
+Read that table the right way round: the slideshow treatment is for those four document subjects and
+nothing else. Every other shot is a rendered set. A document shot is not an excuse to hold a still
+with a slow push over it in place of a built set, and a built set is not an excuse to hold a static
+frame.
+
+## The layout
+
+The film is set in the real place, so the compound has to read as itself to someone from
+Thiruvananthapuram.
+
+- A walled rectangular compound with the temple mass at the centre, the seven-tier gopuram rising
+  over the eastern entrance, the approach street running east from it between rows of shops, the
+  Padmatheertham tank to the north-east of the gate, and the town blocks packed around the walls.
+- The gopuram is broad and slightly flared, seven tiers over a tall granite plinth, roughly 35 m to
+  the finials. The plinth is about 9 m. It is the only warm, gold-crested mass in the frame.
+- The street is a working market street: stalls and awnings on both sides, the gate building at the
+  temple end, the crowd in one colour.
+- Inside, the chambers are one row of six identical modules, open to the front, so the whole run
+  reads as a system rather than six rooms.
+
+**Where the numbers come from.** The layout was measured from OpenStreetMap and set against the
+surveyed plan in `references/map-of-the-temple.jpg`, which is a CC0 reproduction of the temple's own
+lay-out drawing. The metre values in this brief are the ones the scene is built to. The full
+OpenStreetMap measurement table is not reproduced here; if a figure matters, re-measure it from the
+map in `references/` and from OpenStreetMap, and where the scene and the survey disagree, the survey
+wins.
+
+## The renderer
+
+`renderer/` holds the code. The scenes are 3D scene files written as code: geometry, materials,
+camera and text in one file, with three.js doing the drawing. A small renderer drives a headless
+Chrome frame by frame, screenshots each frame, and hands the frames to ffmpeg to encode an MP4.
+
+```bash
+cd renderer
+npm install                                   # three and playwright-core
+node core/render/render-video.mjs scenes/padmanabhaswamy/index.html \
+     --aspect 9:16 --fps 30 --duration 10 --out out/ten-seconds-9x16.mp4
+```
+
+- **Entry point:** `renderer/core/render/render-video.mjs`. First argument is the scene HTML, or a
+  style name under `scenes/`.
+- **Output:** an MP4 at the requested aspect, 1080×1920 or 1920×1080 at scale 1. `--webp` and
+  `--poster` write previews; `--frame-dir` writes resumable JPEG frames for a long render.
+- **Dependencies:** Node 18 or newer, `three` and `playwright-core` (both in `package.json`), a local
+  Chrome or Chromium for playwright to drive, and `ffmpeg` on the PATH. Nothing else. `npm install`
+  is the whole setup.
+- **Determinism:** the renderer seeks the scene clock per frame and screenshots, so the same input
+  gives the same frames. Do not treat screenshot timing as a sync source.
+- **The cut** is derived from the narration timings in `renderer/scenes/padmanabhaswamy/timings.json`
+  and the `PLAN` array in the scene file. Each `PLAN` entry is one shot: which set, where the camera
+  stands, which register it belongs to, and its weight inside a narration unit. Weights are per unit,
+  so changing one moves every shot in that line.
+
+### Vendored code and fonts
+
+The renderer core is from `doorlessai/explainer-video` (MIT, Copyright (c) 2026 Crazy Mei), vendored
+at commit `47369c4ae24036b039a5edf14ee260b03a516355` and copied as-is: the renderer, the browser
+launcher, the static server and the runtime. Three.js r170 is vendored with it, plus the
+EffectComposer, RenderPass and SSAOPass addons. Noto Sans Telugu is bundled for the Telugu captions
+(SIL Open Font License 1.1). Every licence text is in `renderer/licences/`. The copyright headers in
+the vendored files are intact and must stay intact.
+
+## The status page
+
+`index.html` at the root is the page the owner opens on his phone. It reads `renderer/status.json`
+every three seconds and shows which shot is rendering, the frame count, a percentage, elapsed time,
+time left, and the state of every shot. When nothing is rendering it says so.
+
+`renderer/render-status.mjs` writes that file. One line in the frame loop is the whole integration:
+
+```js
+execFileSync("node", ["render-status.mjs", "tick", "--quiet"], { cwd: RENDERER_DIR });
+```
+
+and around each shot: `plan --file shots.json` once, then `start --shot S03 --frames 144`, then
+`finish --shot S03`, and `done` at the end. `fail --shot S03 --error "…"` marks a shot failed. Run
+`node render-status.mjs` with no arguments for the list. Because the page is served from the
+repository, a status file only becomes visible after it is committed and pushed, and the Pages deploy
+finishes, which took about 46 seconds when measured.
+
+## What not to do
+
+- Photoreal stone, carved detail for its own sake, grime, or textures that try to look real.
+- Red anywhere, in the compound or the town.
+- Long static frames held with nothing moving inside them.
+- A film made mostly of document and paper cards.
+- Captions carrying the whole story.
+- Fast cuts, or cuts on the beat.
+- Camera moves that draw attention to themselves.
+- A small subject with dead space around it in the vertical frame.
+
+## Acceptance: how you know a shot is done
+
+1. **It is real 3D and it moves.** The camera moves and something inside the frame moves too, unless
+   it is one of the four document shots.
+2. **The subject fills the frame.** In 9:16, at least 85 percent of the frame height, measured on the
+   rendered frame.
+3. **Both ratios work.** The same shot rendered in 9:16 and 16:9 reads on its own, with nothing cut
+   off, hidden or unreadable.
+4. **No red.** Check the frame, not the palette file.
+5. **Labels are true.** Every shot carries DOCUMENTED or RECONSTRUCTION, and the label matches what
+   the shot shows.
+6. **The timing holds.** The shot boundary lands on a sentence or clause boundary, and no shot runs
+   longer than about 7.5 seconds.
+7. **Ten seconds first.** The first ten seconds are rendered and approved before anything else is
+   built.
