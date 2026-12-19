@@ -83,24 +83,21 @@ above, it does not go in the film.
 
 ## The frames are the reference
 
-`references/` holds our frames: `references/9x16/` at 1080×1920 and `references/16x9/` at 1920×1080,
-every scene under the same file name in both folders so the pair is obvious.
-`references/FRAME-MAP.md` gives both paths for every scene and which shots each covers. The 9:16 set is
-in place; **the 16:9 set is being regenerated and is pending**, so the wide cut of a scene may not be
-there yet.
+`references/` holds 21 scenes, each in both aspects under the same file name: `references/9x16/` at
+941×1672 and `references/16x9/` at 1672×941. `references/FRAME-MAP.md` lists them in film order with
+both paths, `references/SET.md` says in one line what each scene is and which of them are
+reconstructed rather than photographed, and `references/CREDITS.md` gives the source photograph and
+its licence for every scene.
 
 **They are the reference for composition, camera height, density and what each shot contains.** Build
 from them for that.
 
-Two things to hold on to while reading them:
-
 - **They are not plates.** Nothing in `references/` is cut into the film. Every shot is built.
-- **Take the staging, not the tower's shape.** The temple architecture in these frames is not yet
-  right: the tower reads closer to a pagoda than to a Dravidian gopuram, which is a square, tapering,
-  storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a barrel-vaulted
-  or domed crown. **The renderer's own tower has the same fault**: the geometry in
-  `renderer/styles/padmanabhaswamy-toy/index.html` builds the same stepped, pagoda-like form and has
-  to be rebuilt before anything is rendered from this repository. See `references/NOTE.md`.
+- **Use only the frames the shot needs.** The set is a menu, not a checklist.
+- **The renderer's tower still has to be rebuilt.** The frames show a Dravidian gopuram: a square,
+  tapering, storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a
+  barrel-vaulted crown. The geometry in `renderer/styles/padmanabhaswamy-toy/index.html` does not: it
+  builds a stepped, pagoda-like form. Fix it before anything is rendered from this repository.
 
 ## The narration, as text, with its timings
 

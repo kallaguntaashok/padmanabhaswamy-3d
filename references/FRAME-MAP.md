@@ -1,28 +1,31 @@
 # Which frame covers which shot
 
-Every scene is here twice, once at 1080×1920 in `9x16/` and once at 1920×1080 in `16x9/`, under the
-same file name, so the pair is obvious: `9x16/approach-street.png` and `16x9/approach-street.png` are
-the same scene in the two cuts.
+21 scenes, each in both aspects, under the same file name in each folder: `9x16/s03_tank.jpg` and
+`16x9/s03_tank.jpg` are the same shot. Listed in film order, following the narration from above the
+temple down into the vaults. The one-line description of each scene, and what is reconstructed rather
+than photographed, is in `SET.md`; the source photograph and its licence for each scene is in
+`CREDITS.md`.
 
-**The 9:16 set is in place. The 16:9 set is being regenerated and is pending.** The table below lists
-both paths for every scene and marks the wide side pending until the frames land.
-
-| Scene | 9:16 | 16:9 | Shots | What it shows |
+| # | Scene | 9:16 | 16:9 | What it shows |
 | --- | --- | --- | --- | --- |
-| approach street | `9x16/approach-street.png` | `16x9/approach-street.png`, pending | 01, 05, 48 | The approach street between the colonnades, the gopuram closing the far end. |
-| courtyard flagstaff | `9x16/courtyard-flagstaff.png` | `16x9/courtyard-flagstaff.png`, pending | 02, 03, 08 | The outer courtyard, the golden flagstaff in front of the gopuram, the colonnade running away to the left. |
-| crowd in courtyard | `9x16/crowd-in-courtyard.png` | `16x9/crowd-in-courtyard.png`, pending | 01, 06 | Pilgrims crossing the courtyard toward the gopuram, one figure carrying a pot on the head. |
-| gopuram from below | `9x16/gopuram-from-below.png` | `16x9/gopuram-from-below.png`, pending | 07 | The seven-storey gopuram from its foot, filling the frame, gold finials against the sky. |
-| temple tank | `9x16/temple-tank.png` | `16x9/temple-tank.png`, pending | 09 | The Padmatirtham tank: steps down to the water, mandapas, the gopuram beyond the far wall. |
-| route six chambers | `9x16/route-six-chambers.png` | `16x9/route-six-chambers.png`, pending | 11 | All six chambers seen from above in one frame, the doors lit in the order they were opened. |
-| chamber 1 coins | `9x16/chamber-1-coins.png` | `16x9/chamber-1-coins.png`, pending | 18 | Chamber 1: sacks of coins spilling across the floor, stacked coin columns, two brass bowls, one lamp. |
-| chamber 2 chains | `9x16/chamber-2-chains.png` | `16x9/chamber-2-chains.png`, pending | 29 | Chamber 2: gold chains hanging on wall pegs, coils on the floor, one run trailing to a stone chest. |
-| chamber 3 crowns | `9x16/chamber-3-crowns.png` | `16x9/chamber-3-crowns.png`, pending | 26 | Chamber 3: four gold crowns, a gold cup, a folded cloth on a stone bench, two wooden chests. |
-| chamber 4 vessels | `9x16/chamber-4-vessels.png` | `16x9/chamber-4-vessels.png`, pending | run-through | Chamber 4: gold vessels of every size, one large pot in the centre, a few terracotta pieces for contrast. |
-| chamber 5 gold bars | `9x16/chamber-5-gold-bars.png` | `16x9/chamber-5-gold-bars.png`, pending | run-through | Chamber 5: a stack of gold bars against a heap of coins, four chests, one open and full of coins. |
-| sealed door serpents | `9x16/sealed-door-serpents.png` | `16x9/sealed-door-serpents.png`, pending | 41 | The sealed door inside the chamber: a gold serpent coiled through the ring, warm light down the seam. |
-| object chain | `9x16/object-chain.png` | `16x9/object-chain.png`, pending | 22 | One gold chain coiled alone on a plain stone ground. |
-| object crown | `9x16/object-crown.png` | `16x9/object-crown.png`, pending | 23 | One gold crown alone on a plain stone ground. |
-| object coin | `9x16/object-coin.png` | `16x9/object-coin.png`, pending | 24 | One gold coin alone on a plain stone ground, at ground level. |
-| object sack | `9x16/object-sack.png` | `16x9/object-sack.png`, pending | 25 | One cloth sack spilling coins onto a plain stone ground. |
-| object vessel | `9x16/object-vessel.png` | `16x9/object-vessel.png`, pending | vessel chamber | One gold vessel alone on a plain stone ground. |
+| 01 | x01_cutaway_long | `9x16/x01_cutaway_long.jpg` | `16x9/x01_cutaway_long.jpg` | establishing reveal: the temple as a solid model, whole and sunlit on its ground plane with the town around it, and a shallow clean cut along the near side showing six separate dark vault chambers side by side directly under the temple floor, each with one small gold glint. |
+| 02 | s06_aerial | `9x16/s06_aerial.jpg` | `16x9/s06_aerial.jpg` | aerial of the whole compound in daylight: gopuram, mandapa roofs, courtyards, walls and palms. |
+| 03 | s01_gopuram_east | `9x16/s01_gopuram_east.jpg` | `16x9/s01_gopuram_east.jpg` | the eastern gopuram from below, Dravidian tiers rising to a barrel-vaulted crown with finials. |
+| 04 | s02_east_nada | `9x16/s02_east_nada.jpg` | `16x9/s02_east_nada.jpg` | the east entrance gateway with its tiered roof, seen from the street. |
+| 05 | s04_courtyard | `9x16/s04_courtyard.jpg` | `16x9/s04_courtyard.jpg` | the courtyard and its colonnades, stone paving, tiled roofs around. |
+| 06 | s05_corridor | `9x16/s05_corridor.jpg` | `16x9/s05_corridor.jpg` | the corridor of carved yali pillars, daylight falling down the passage. |
+| 07 | s03_tank | `9x16/s03_tank.jpg` | `16x9/s03_tank.jpg` | the temple tank by day, gopuram and tiled buildings along the far edge. |
+| 08 | s07_tank_dawn | `9x16/s07_tank_dawn.jpg` | `16x9/s07_tank_dawn.jpg` | the same tank at first light: low warm sun, stone steps lit in a rhythm down to the water, mist on the far edge. |
+| 09 | i05_tank_night | `9x16/i05_tank_night.jpg` | `16x9/i05_tank_night.jpg` | the tank at night, the temple lit warm gold against a dark sky, reflections in black water. |
+| 10 | i02_south_nada | `9x16/i02_south_nada.jpg` | `16x9/i02_south_nada.jpg` | the south gateway with its tiered roof filling the frame, street and people below. |
+| 11 | i03_north_nada | `9x16/i03_north_nada.jpg` | `16x9/i03_north_nada.jpg` | the north gateway, crowd and steps along the bottom. |
+| 12 | i04_west_nada | `9x16/i04_west_nada.jpg` | `16x9/i04_west_nada.jpg` | the west gateway and its courtyard walls. |
+| 13 | i01_mandapa_interior | `9x16/i01_mandapa_interior.jpg` | `16x9/i01_mandapa_interior.jpg` | the dark mandapa, carved pillars running the full height, lamps on the floor, a lit doorway at the far end. |
+| 14 | d01_sanctum | `9x16/d01_sanctum.jpg` | `16x9/d01_sanctum.jpg` | the sanctum seen through a dark stone doorway: the reclining form of Anantha Padmanabha lit warm in the dark. |
+| 15 | d02_serpent_door | `9x16/d02_serpent_door.jpg` | `16x9/d02_serpent_door.jpg` | the serpent door. An artist's impression, not a photograph of the real door; the caption for this beat should say so. |
+| 16 | v01_chamber_coins | `9x16/v01_chamber_coins.jpg` | `16x9/v01_chamber_coins.jpg` | coins heaped on a low ledge under one wall lamp. |
+| 17 | v02_chamber_chains | `9x16/v02_chamber_chains.jpg` | `16x9/v02_chamber_chains.jpg` | gold chains hanging in a lamp-lit niche. |
+| 18 | v03_chamber_crowns | `9x16/v03_chamber_crowns.jpg` | `16x9/v03_chamber_crowns.jpg` | crowns in a row along a raised stone sill. |
+| 19 | v04_chamber_vessels | `9x16/v04_chamber_vessels.jpg` | `16x9/v04_chamber_vessels.jpg` | gold and brass vessels and bowls stacked on the floor, seen through a doorway. |
+| 20 | v05_chamber_bars | `9x16/v05_chamber_bars.jpg` | `16x9/v05_chamber_bars.jpg` | stacked gold bars banked along a colonnade wall running into darkness. |
+| 21 | v06_chamber_sealed | `9x16/v06_chamber_sealed.jpg` | `16x9/v06_chamber_sealed.jpg` | the sealed chamber, empty and black, one lamp, the door lost in shadow. |
