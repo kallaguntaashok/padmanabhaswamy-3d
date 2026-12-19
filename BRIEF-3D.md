@@ -10,8 +10,9 @@ A Telugu YouTube piece about the sealed chambers under the Padmanabhaswamy templ
 Thiruvananthapuram: the six vaults, what was documented, what was found when they opened, and the
 one door nobody has opened. The audience is Telugu-speaking, watching on a phone.
 
-- **Format: vertical 9:16, 1080×1920, primary.** A 16:9 version may be made later from the same
-  scenes; it is not the target and nothing should be composed for it first.
+- **Format: vertical 9:16, 1080×1920, primary; 16:9 second.** Both cuts come off the same scene
+  file. See "Both aspect ratios come off one scene" below: this is a hard requirement, not a
+  preference.
 - **Narration-led.** The voice carries the film. The picture illustrates it.
 - **Length: about 1 minute 40 seconds.** The current cut runs 3:15 and is too long for this format.
   At 1:40 there is room for roughly 20 to 25 shots of four to six seconds each, one per narration
@@ -106,6 +107,25 @@ no cuts on the beat.
 hall pushes forward gently over the desks, the model village drifts across the sheds. If a move can
 be noticed as a move, it is too fast.
 
+## Both aspect ratios come off one scene (hard requirement)
+
+Every visual item must render in both 9:16 (1080×1920) and 16:9 (1920×1080) from the same scene,
+without being rebuilt. 9:16 is the primary cut and 16:9 is the second, and they are the same film,
+so a shot that only works in one of them is a failed shot.
+
+- **Author the scene once.** The camera and the framing are parameters, not baked into the geometry.
+  A camera position that is tuned for the vertical frame is a value passed in, not the only value
+  the scene knows.
+- **Nothing is composed only for vertical.** A shot that works in 9:16 only because the subject
+  happens to fill the height is a failed shot. The subject, the crowd and the signage have to
+  survive a horizontal crop as well: what is in frame in the tall version must still be in frame,
+  and readable, in the wide one.
+- **The same rule for text and signage.** Plaques, boards and captions are placed by a variable, so
+  they can be re-laid for the wide frame instead of being burned in at one position. Nothing that
+  carries meaning may sit in the part of the frame that only one ratio has.
+- **The acceptance test, plainly.** Pick any three shots. Render each in both ratios. Both must
+  read on their own, with no element cut off, hidden or unreadable.
+
 ## Colour and light
 
 Flat saturated colours, soft even light, no dramatic shadows, a dark ground under bright buildings.
@@ -145,6 +165,7 @@ full-frame cards.
 ## What to hand back
 
 - A vertical MP4, 1080×1920, 24 or 30 fps, H.264, with the narration muxed in.
+- The same film in 16:9, 1920×1080, rendered from the same scene file with no rebuilt geometry.
 - One shot per narration line, in order, with the line each shot serves written down.
 - A contact sheet: one frame per shot, so the whole film can be read at a glance.
 - A list of which shots use a photographic insert, and where each photograph came from, so the
