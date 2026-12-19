@@ -10,6 +10,9 @@ here: no earlier renders, no stills, no previous film output. Build it new.
 > is to see whether the look follows this brief before anyone spends a day on the other shots.
 > Nothing else gets built until those ten seconds are approved.
 
+> **Use only the frames the shot needs.** The reference set is a menu, not a checklist. Do not build
+> or render every scene in it.
+
 ## What the film is
 
 A Telugu YouTube piece about the sealed chambers under the Padmanabhaswamy temple in
