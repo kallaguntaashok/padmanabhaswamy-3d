@@ -1,7 +1,7 @@
 # పద్మనాభస్వామి గుడి — the vaults film. Build brief.
 
-This repository is the whole job. One page that shows a render running, this brief, the real
-photographs the look is built from, and the renderer itself. Nothing from the previous cut is in
+This repository is the whole job. One page that shows a render running, this brief, our own frames as
+the reference, and the renderer itself. Nothing from the previous cut is in
 here: no earlier renders, no stills, no previous film output. Build it new.
 
 > **Build ten seconds first. Do not build the whole film.**
@@ -68,11 +68,30 @@ above, it does not go in the film.
 - **Text budget.** No more than about 20 percent of the runtime may be text or document cards.
   Everything else is a built visual. Signage that lives inside the set is not a card and does not
   count against the budget.
-- **Rights.** `references/CREDITS.md` gives the author, licence and Commons page for every
-  photograph in `references/`. Two of the four are CC BY-SA, so anything derived from them carries
-  the same licence and must credit the author. Do not add an image whose licence is not recorded.
+- **Rights.** The frames in `references/` are our own renders, so there is no third-party licence
+  attached to them. The one photograph the scene pastes into the set is credited in
+  `renderer/styles/padmanabhaswamy-toy/CREDITS.md` (CC BY 4.0), and that credit has to travel with
+  the render wherever it is published.
 - **Nothing from the previous cut.** No earlier render, still, contact sheet or clip is to be reused
-  as footage. The frames in `references/` are photographs of the real temple, not our output.
+  as footage. The frames in `references/` are the reference for composition and register; they are
+  not plates to be cut into the film, and the film is not to be assembled from them.
+
+## The frames are the reference
+
+`references/` holds seventeen frames of our own: 1080×1920 stills from our scene, named for what each
+one shows, with `references/FRAME-MAP.md` saying which shots of the list each one covers. They are
+the visual specification. Build from them, not from the reference videos and not from a verbal
+description alone.
+
+Two things to read them with:
+
+- **They are the register, not the final look.** Colour has moved on since they were rendered: the
+  rule now is no red anywhere, and some of these frames still carry red roof tiles. Where a frame and
+  the colour rules disagree, the rules win.
+- **They are not plates.** Nothing here is cut into the film. Every shot is built.
+
+Where the frames still fall short of the rules, stated plainly so nobody inherits it: there is no
+photographic insert anywhere yet, and the crowd is thinner than the rule asks for.
 
 ## The narration, as text, with its timings
 
@@ -231,10 +250,10 @@ The gopuram the scene builds is about 80 m to the finial, eight tiers over a 54 
 tallest thing in every frame it is in, and it is the only warm, gold-crested mass.
 
 The internal arrangement follows the CC0 plan credited in
-`renderer/styles/padmanabhaswamy-toy/CREDITS.md` and reproduced in
-`references/map-of-the-temple.jpg`: four corner towers, the outer enclosure, the second ring, the
-sanctum with its mandapams, and the east entrance with its steps. The rule for anyone building it: **OSM gives position and size, the CC0 plan gives the internal
-arrangement only, and if the two ever conflict OSM wins on position.**
+`renderer/styles/padmanabhaswamy-toy/CREDITS.md`: four corner towers, the outer enclosure, the
+second ring, the sanctum with its mandapams, and the east entrance with its steps. The rule for
+anyone building it: **OSM gives position and size, the CC0 plan gives the internal arrangement
+only, and if the two ever conflict OSM wins on position.**
 
 The scene as it ships: shot 01, 0.0 to 3.5 s, up the approach street to the East Fort gate, crowd on
 both pavements, buses on the road, a slow push in. Shot 02, 3.5 to 10.0 s, the compound from above,
