@@ -1,7 +1,7 @@
 # పద్మనాభస్వామి గుడి — the vaults film. Build brief.
 
-This repository is the whole job. One page that shows a render running, this brief, our own frames as
-the reference, and the renderer itself. Nothing from the previous cut is in
+This repository is the whole job. One page that shows a render running, this brief, and the renderer
+itself. Nothing from the previous cut is in
 here: no earlier renders, no stills, no previous film output. Build it new.
 
 > **Build ten seconds first. Do not build the whole film.**
@@ -68,30 +68,24 @@ above, it does not go in the film.
 - **Text budget.** No more than about 20 percent of the runtime may be text or document cards.
   Everything else is a built visual. Signage that lives inside the set is not a card and does not
   count against the budget.
-- **Rights.** The frames in `references/` are our own renders, so there is no third-party licence
-  attached to them. The one photograph the scene pastes into the set is credited in
-  `renderer/styles/padmanabhaswamy-toy/CREDITS.md` (CC BY 4.0), and that credit has to travel with
-  the render wherever it is published.
+- **Rights.** No third-party image sits in this repository except the one photograph the scene pastes
+  into the set, credited in `renderer/styles/padmanabhaswamy-toy/CREDITS.md` (CC BY 4.0). That credit
+  travels with the render wherever it is published.
 - **Nothing from the previous cut.** No earlier render, still, contact sheet or clip is to be reused
-  as footage. The frames in `references/` are the reference for composition and register; they are
-  not plates to be cut into the film, and the film is not to be assembled from them.
+  as footage, and no frame of ours is a plate to be cut into the film. Every shot is built.
 
-## The frames are the reference
+## The reference images are pending a corrected rebuild
 
-`references/` holds seventeen frames of our own: 1080×1920 stills from our scene, named for what each
-one shows, with `references/FRAME-MAP.md` saying which shots of the list each one covers. They are
-the visual specification. Build from them, not from the reference videos and not from a verbal
-description alone.
+`references/` holds one note and no images. The previous set of frames was withdrawn on 19 December
+2026 because the tower in them read as a Chinese or Tibetan pagoda, tiered with upturned eaves,
+rather than a Dravidian gopuram: a square, tapering, storeyed tower with straight-sided tiers,
+horizontal cornices and carved bands, and a barrel-vaulted or domed crown. A tool following those
+frames would reproduce the mistake, so they are not a specification for anything.
 
-Two things to read them with:
-
-- **They are the register, not the final look.** Colour has moved on since they were rendered: the
-  rule now is no red anywhere, and some of these frames still carry red roof tiles. Where a frame and
-  the colour rules disagree, the rules win.
-- **They are not plates.** Nothing here is cut into the film. Every shot is built.
-
-Where the frames still fall short of the rules, stated plainly so nobody inherits it: there is no
-photographic insert anywhere yet, and the crowd is thinner than the rule asks for.
+**The renderer carries the same fault.** The tower geometry in
+`renderer/styles/padmanabhaswamy-toy/index.html` currently builds a stepped, pagoda-like form. It has
+to be rebuilt as a Dravidian gopuram before anything is rendered from this repository. Until it is,
+the look is the words in this file and nothing else. See `references/NOTE.md`.
 
 ## The narration, as text, with its timings
 
@@ -117,7 +111,7 @@ audio file is in this repository: the recording is held outside it.
 
 ## The look
 
-Six rules, and two more set later. They are the whole visual specification.
+Six rules, and two more set later. With the frames withdrawn, these are the whole visual specification.
 
 1. **No red anywhere.** The temple is white and gold and is the only warm thing in the frame. Houses
    cream and stone with grey or slate roofs, shops a darker blue-grey, the crowd one single colour.
