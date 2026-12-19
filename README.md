@@ -4,15 +4,15 @@ A style and build brief for the 3D look of the Padmanabhaswamy vaults film: a Te
 piece about the sealed chambers under the temple in Thiruvananthapuram, vertical 9:16, led by
 narration, about one minute forty seconds.
 
-- **[BRIEF-3D.md](BRIEF-3D.md)** — the brief. Read this first. It is the deliverable; everything
-  else in this repository exists to illustrate it.
-- **samples/** — three videos, for look and method only:
+- **[BRIEF-3D.md](BRIEF-3D.md)** — the brief. Read this first. It is the deliverable; the frames
+  and the proof shot exist to illustrate it.
+- **`samples/frames/`** — seventeen stills from our own scene at 1080×1920, the exterior and crowd,
+  the route, the five chamber interiors, the sealed door, and five single objects shot alone on a
+  plain ground. These are the look we are building toward.
+- **[samples/FRAME-MAP.md](samples/FRAME-MAP.md)** — which frame covers which shot of the 48-shot
+  list, and one line on what each one shows.
+- **`samples/current-proof-shot.mp4`** — six seconds of our own work in progress, a single camera
+  move over the temple compound. It shows the geometry, the signage and the repetition working, and
+  it shows what is still missing: it has no photographic insert anywhere.
 
-| File | Length | What it is, and what it is a reference for |
-| --- | --- | --- |
-| `reference-1-tirumala-model.mp4` | 72 s | A model-village explainer of the Tirumala queue complex. Reference for deliberately crude geometry, signage as physical objects inside the set, and scale carried by rows of tiny identical figures. |
-| `reference-2-hundi-journey.mp4` | 94 s | The better teacher of the two: a hundi's journey through sorting and counting. Reference for real photographs pasted into the 3D space, physical signage over machines and doors, a counting hall of identical figures in rows, and a real currency note held close to camera. |
-| `current-proof-shot.mp4` | 6 s | Our own work in progress, not a reference to copy. It gets the crude geometry, the signage and the repetition right, and misses the photographic insert entirely. |
-
-The two reference videos are other people's work. They are here to show the look and the method;
-nothing in them is ours to reuse as footage.
+Everything in `samples/` is our own render. There is no third-party footage in this repository.

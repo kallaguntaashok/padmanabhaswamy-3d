@@ -1,18 +1,19 @@
 # The 3D look of the Padmanabhaswamy vaults film — build brief
 
-This is a build brief for the 3D look of one film. It is written to be followed by a 3D artist or
-by a renderer working from code, without coming back with questions. The three videos in `samples/`
-show the look; this file says what to do and what not to do.
+This is a build brief for the 3D look of one film. It is written to be followed by a 3D artist or by
+a renderer working from code, without coming back with questions. `samples/frames/` holds seventeen
+stills from our own scene, and `samples/FRAME-MAP.md` says which shot of the list each one covers.
+Those frames are what we are building toward. This file says what to do, and where the current frames
+still fall short of it.
 
 ## What the film is
 
 A Telugu YouTube piece about the sealed chambers under the Padmanabhaswamy temple in
-Thiruvananthapuram: the six vaults, what was documented, what was found when they opened, and the
-one door nobody has opened. The audience is Telugu-speaking, watching on a phone.
+Thiruvananthapuram: the six vaults, what was documented, what was found when they opened, and the one
+door nobody has opened. The audience is Telugu-speaking, watching on a phone.
 
-- **Format: vertical 9:16, 1080×1920, primary; 16:9 second.** Both cuts come off the same scene
-  file. See "Both aspect ratios come off one scene" below: this is a hard requirement, not a
-  preference.
+- **Format: vertical 9:16, 1080×1920, primary; 16:9 second.** Both cuts come off the same scene file.
+  See "Both aspect ratios come off one scene" below: this is a hard requirement, not a preference.
 - **Narration-led.** The voice carries the film. The picture illustrates it.
 - **Length: about 1 minute 40 seconds.** The current cut runs 3:15 and is too long for this format.
   At 1:40 there is room for roughly 20 to 25 shots of four to six seconds each, one per narration
@@ -21,91 +22,89 @@ one door nobody has opened. The audience is Telugu-speaking, watching on a phone
 Editorial rules about what is documented and what is legend are not in this file. This brief is only
 about how the picture is built.
 
-## The three samples, and what each one teaches
+## What the samples are, and are not
 
-**`samples/reference-1-tirumala-model.mp4`** (72 s) — a model village of the Tirumala queue complex.
-Worth studying for: the temple and the queue sheds are stacked boxes with flat colour; every label
-in the film is a physical board in the scene ("VAIVIKUNTAM QUEUE COMPLEX", the compartment numbers
-03, 06, 07, 10, a "STEPS" sign); and the scale of the crowd comes from hundreds of tiny identical
-figures walking in rows. The one photographic element is a darshan token card sitting on a modelled
-stand.
+The seventeen stills are our own work: a temple compound in daylight, a lit chamber run, a sealed
+door, and five single objects alone on a plain ground. They are not finished frames and they are not
+a reference to copy. They show the register we want, and in three places (listed at the end) they
+still break the rules below. Where a frame and this brief disagree, this brief wins.
 
-**`samples/reference-2-hundi-journey.mp4`** (94 s) — the better teacher. A hundi's journey through
-sorting and counting. Worth studying for: a real photographed pile of currency notes filling the
-frame inside a modelled room; a blue "SORTER" board over the coin machine with glass bins of coins
-below it; a counting hall of two hundred identical seated figures in identical rows at identical
-desks; bundles of notes laid in a grid on a plain floor to show a number; and a real ten rupee note
-held close to camera at the end. Almost all of its detail comes from those photographs, not from
-modelling.
-
-**`samples/current-proof-shot.mp4`** (6 s) — our own work in progress, from before reference two
-arrived. It gets the crude geometry, the signage and the rows of identical figures right. It misses
-the photographic insert completely, which is why it feels thinner than either reference. It is not a
-reference to copy; it is here so you can see where we got to.
+`samples/current-proof-shot.mp4` is six seconds of our own work in progress, one slow move over the
+compound. It shows the geometry, the signage and the repetition working together, and it shows what
+is missing: no photographic insert anywhere in it.
 
 ## The six rules of the look
 
-### 1. Geometry is deliberately crude
+### 1. Geometry is deliberately simple
 
-Boxes, cylinders, cones, simple extrusions. No stone texture, no carving, no grime, no photoreal
-surface work.
+Boxes, cylinders, cones, lathe shapes, simple extrusions. No photoreal surface work, no grime, no
+surface detail that exists only to look expensive.
 
-*Example.* In reference one the temple is a stack of boxes with flat colour, and the queue sheds are
-long boxes with a pitched roof; in our proof shot the gopuram is a stack of striped boxes. Nobody
-in the audience mistakes either for a photograph, and that is fine. If a shape has to be understood,
-it is a box, a cylinder, a cone or an extrusion. The craft is not in the model.
+*In our frames.* Each of the five chambers is one box room with a flat door, a painted number and a
+floor. The vessels are lathe shapes. The single-object shots are one shape on a plain plane. Nobody
+in the audience mistakes any of it for a photograph, and that is the point: the craft is not in the
+model, so time spent sculpting it is time not spent on the shot.
+
+Where a repeating motif is the subject itself, as on the gopuram, the motif is allowed to be a
+repeated element rather than modelled carving. See the last section.
 
 ### 2. Detail comes from real photographs pasted into the 3D space
 
-Not from modelling. This is the rule that separates a rich frame from a thin one.
+Not from modelling. This is the rule that separates a rich frame from a thin one, and it is the rule
+our current frames follow least.
 
-*Example.* In reference two the opening shot is a real photographed pile of Indian and foreign
-currency filling the frame inside a modelled room, and the closing shot is a real ten rupee note
-held close to camera against a modelled wall. In reference one, the darshan token is a photograph on
-a modelled stand. That is where the eye gets its detail.
+*What it means in practice.* Shoot or source the photograph, cut it out if it needs a clean edge, put
+it on a flat plane in the scene with a soft contact shadow, and let the camera move slowly past it.
+One photograph per shot is enough. A real object photographed and placed in a modelled room gives the
+eye somewhere to rest; a modelled version of the same object gives it nothing.
 
-*How to do it.* Shoot or source the photograph, cut it out if it needs a clean edge, put it on a
-flat plane in the scene with a soft contact shadow, and let the camera move slowly past it. One
-photograph per shot is enough. Do not texture a whole wall with a photograph; place an object.
+*Where it belongs in this film.* The gold: a real coin, a real chain link, a real woven sack, a real
+vessel photographed close and placed in the chamber. The documents: a real survey page, a real
+temple record, a real newspaper cutting. Anything the narration names as a thing that exists can be a
+photograph rather than a model.
+
+Do not texture a whole wall with a photograph. Place an object.
 
 ### 3. Labels are physical signs inside the set, not captions on screen
 
-*Example.* A black board bolted to a wall reading GOLD, SILVER, FOREIGN CURRENCY. A blue sign over a
-machine reading COIN SORTING MACHINE. Reference two does exactly this over the coin sorter; reference
-one does it with the queue complex board and the compartment numbers; our proof shot does it with
-black boards on the walls.
+*In our frames.* Every chamber door carries its number, one to five, painted on the door at the size
+a real painted numeral would be, and read from the camera's distance. In the route frame the six
+doors are lit in the order they were opened and the numbers carry the order; nothing needs a caption
+to explain it.
 
-Text lives in the world, at the size it would really be, seen from the camera's distance. Small
-on-screen captions may also run, but the signage is what carries the naming.
+Text lives in the world: a board bolted to a wall, a sign over a machine, a painted numeral on a
+door, a plaque on a stand. Small on-screen captions may also run, but the signage is what carries the
+naming.
 
 ### 4. Numbers are shown as physical piles with a scale reference
 
-*Example.* Eleven thousand kilos of gold becomes a floor of stacked gold bars with one single bar
-laid in front of them. Reference two does the same thing with money: a grid of note bundles on a
-plain floor, with the number written above it. The comparison explains the number, so the narration
-does not have to.
+*In our frames.* Chamber five puts a stack of gold bars beside a heap of coins, and the single-object
+shots isolate one coin, one chain, one crown, one sack and one vessel. The single object is the unit;
+the pile is the number. Put one unit of the thing in front of the pile and the audience does the
+comparison themselves.
 
-Whenever a number matters, build the pile, put one unit of it in front, and let the shot sit long
-enough for the audience to do the comparison themselves.
+Whenever a number matters, build the pile, put one unit in front of it, and let the shot sit long
+enough for the comparison to land.
 
 ### 5. Scale comes from repetition, not from detail
 
-*Example.* Reference two's counting hall: rows and rows of identical figures at identical desks,
-every one the same size and the same spacing. Reference one's queue: hundreds of tiny identical
-people walking in rows into the complex. One lone figure standing in the middle for scale, or
-thousands of tiny identical people in a courtyard below.
+*In our frames.* The route frame shows all six chambers at once as one module repeated six times,
+which is what makes the run of them read as a system rather than six rooms. The courtyard frame puts
+pilgrims at the same size at the same spacing so the compound reads at its real size.
 
-Every figure the same size, the same spacing, no jitter, no random rotation, no variation in colour
-beyond a small set. The moment they differ, the scale reads as chaos instead of a crowd.
+Every repeated figure the same size, the same spacing, no jitter, no random rotation, no variation
+beyond a small set of colours. The moment they differ, the scale reads as chaos instead of a crowd.
+
+Our current crowd frame is thin on this: about a dozen figures where the rule asks for many more.
+See the last section.
 
 ### 6. The camera is slow
 
 A dolly forward. A slow drift sideways. A slow orbit of a few degrees. Nothing fast, nothing clever,
 no cuts on the beat.
 
-*Example.* Every shot in both references holds one slow move from beginning to end; the counting
-hall pushes forward gently over the desks, the model village drifts across the sheds. If a move can
-be noticed as a move, it is too fast.
+*In our frames.* The proof shot is one slow move over the compound from beginning to end, and the
+stills are frames from moves like it. If a move can be noticed as a move, it is too fast.
 
 ## Both aspect ratios come off one scene (hard requirement)
 
@@ -114,53 +113,65 @@ without being rebuilt. 9:16 is the primary cut and 16:9 is the second, and they 
 so a shot that only works in one of them is a failed shot.
 
 - **Author the scene once.** The camera and the framing are parameters, not baked into the geometry.
-  A camera position that is tuned for the vertical frame is a value passed in, not the only value
-  the scene knows.
+  A camera position that is tuned for the vertical frame is a value passed in, not the only value the
+  scene knows.
 - **Nothing is composed only for vertical.** A shot that works in 9:16 only because the subject
-  happens to fill the height is a failed shot. The subject, the crowd and the signage have to
-  survive a horizontal crop as well: what is in frame in the tall version must still be in frame,
-  and readable, in the wide one.
+  happens to fill the height is a failed shot. The subject, the crowd and the signage have to survive
+  a horizontal crop as well: what is in frame in the tall version must still be in frame, and
+  readable, in the wide one.
 - **The same rule for text and signage.** Plaques, boards and captions are placed by a variable, so
   they can be re-laid for the wide frame instead of being burned in at one position. Nothing that
   carries meaning may sit in the part of the frame that only one ratio has.
-- **The acceptance test, plainly.** Pick any three shots. Render each in both ratios. Both must
-  read on their own, with no element cut off, hidden or unreadable.
+- **The acceptance test, plainly.** Pick any three shots. Render each in both ratios. Both must read
+  on their own, with no element cut off, hidden or unreadable.
 
 ## Colour and light
 
-Flat saturated colours, soft even light, no dramatic shadows, a dark ground under bright buildings.
+Flat saturated colours, soft even light, no dramatic shadows, a darker ground under bright buildings.
 
-The palette in the references is small: a green ground, red or terracotta roofs, white or cream
-walls, one saturated accent (blue for a sign, gold for metal). Light comes from everywhere at once;
-there is no key light, no rim, no long shadow. The ground is darker than the buildings so the
-buildings read as objects sitting on it. Keep the background simple: sky, or flat ground, or a
-dark field. No clutter behind the subject.
+The palette in the frames is small: warm stone and gold inside, a pale sky and grey stone outside, one
+saturated accent for metal. Light comes from everywhere at once; there is no key light, no rim, no
+long shadow. The ground is darker than the buildings so the buildings read as objects sitting on it.
+Keep the background simple: sky, flat ground, or a dark field. No clutter behind the subject.
 
 ## Narration first
 
-The narration is written before any visual, and each shot illustrates one sentence of it. This is
-the single biggest reason the references feel tight.
+The narration is written before any visual, and each shot illustrates one sentence of it. This is the
+single biggest reason a film like this feels tight.
 
-Do not build frames first and fit a story afterwards. For this film the narration already exists as
-eleven lines with measured durations; the shot list follows those lines, not the other way round. If
-a line needs two shots, give it two; if a shot has no line, cut it.
+Do not build frames first and fit a story afterwards. For this film the narration exists as eleven
+lines with measured durations; the shot list follows those lines, not the other way round. If a line
+needs two shots, give it two; if a shot has no line, cut it.
 
 ## Text budget
 
 No more than about 20 percent of the runtime may be text or document cards. Everything else is a
 built visual. A card that shows a document, a page, a list or a caption counts against that budget.
 
-The references are mostly built scenes, with text appearing as signage inside them rather than as
-full-frame cards.
+Text that lives inside the set as signage is not a card and does not count against it. That is the
+difference between a film with names in it and a film made of slides.
 
 ## What not to do
 
-- Photoreal stone, carved detail, grime, or textures that try to look real.
+- Photoreal stone, carved detail for its own sake, grime, or textures that try to look real.
 - Long static frames held for six seconds with nothing moving.
 - A film made mostly of document and paper cards.
 - Captions carrying the whole story.
 - Fast cuts, or cuts on the beat.
 - Camera moves that draw attention to themselves.
+
+## Where the current frames do not yet follow these rules
+
+Three places, stated plainly so nobody inherits them:
+
+1. **The gopuram and the chamber walls carry sculpted and textured detail**, against rule 1. The
+   gopuram's tiers are carved motifs and the chamber stone has surface texture. Keep the gopuram's
+   repetition, since the motif is the subject, but do not extend that treatment to the walls, floors
+   and props.
+2. **There is no photographic insert anywhere**, against rule 2. This is the largest gap between the
+   current frames and the look this brief asks for.
+3. **The crowd frame is thin**, against rule 5: about a dozen figures where the compound needs many
+   times that, at even spacing, before it reads at its real size.
 
 ## What to hand back
 
@@ -168,5 +179,5 @@ full-frame cards.
 - The same film in 16:9, 1920×1080, rendered from the same scene file with no rebuilt geometry.
 - One shot per narration line, in order, with the line each shot serves written down.
 - A contact sheet: one frame per shot, so the whole film can be read at a glance.
-- A list of which shots use a photographic insert, and where each photograph came from, so the
-  rights are clear before anything is published.
+- A list of which shots use a photographic insert, and where each photograph came from, so the rights
+  are clear before anything is published.
