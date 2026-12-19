@@ -80,8 +80,11 @@ above, it does not go in the film.
 
 ## The frames are the reference
 
-`references/` holds seventeen frames of our own, 1080×1920, generated as images from our direction,
-with `references/FRAME-MAP.md` saying which shots of the list each one covers.
+`references/` holds our frames: `references/9x16/` at 1080×1920 and `references/16x9/` at 1920×1080,
+every scene under the same file name in both folders so the pair is obvious.
+`references/FRAME-MAP.md` gives both paths for every scene and which shots each covers. The 9:16 set is
+in place; **the 16:9 set is being regenerated and is pending**, so the wide cut of a scene may not be
+there yet.
 
 **They are the reference for composition, camera height, density and what each shot contains.** Build
 from them for that.
