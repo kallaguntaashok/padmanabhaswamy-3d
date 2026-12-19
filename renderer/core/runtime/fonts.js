@@ -10,7 +10,7 @@
 export const BUNDLED_FONTS = [
   {
     family: "Noto Sans Telugu",
-    url: new URL("./fonts/NotoSansTelugu-subset.woff2", import.meta.url).href,
+    url: "/core/runtime/fonts/NotoSansTelugu-subset.woff2",
     descriptors: { weight: "100 900", style: "normal", display: "block" },
   },
 ];

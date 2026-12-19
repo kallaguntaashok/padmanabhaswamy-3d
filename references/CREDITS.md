@@ -21,5 +21,8 @@ look. None of them is our output, and none of them may be presented as a frame o
 Two of the four carry share-alike, so a frame built directly on one of them inherits that licence. A
 frame built from the geometry and the palette alone does not.
 
+If a clean licence position is wanted, the two CC BY-SA photographs can be swapped for CC0
+alternatives without changing anything else in this repository. They are left in as they are.
+
 Licence and author were read from each file's own Wikimedia Commons page on 19 December 2026. If a
 page changes, the page is the source of truth, not this table.

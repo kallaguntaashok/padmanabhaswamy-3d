@@ -103,8 +103,9 @@ Six rules, and two more set later. They are the whole visual specification.
 1. **No red anywhere.** The temple is white and gold and is the only warm thing in the frame. Houses
    cream and stone with grey or slate roofs, shops a darker blue-grey, the crowd one single colour.
 2. **Not a slideshow.** Every shot is real 3D that moves: the camera moves and something inside the
-   frame moves too. A still with a slow push over it is not a shot. The one exception is the
-   document treatment in the table below.
+   frame moves too. A still with a slow push over it is not acceptable for a 3D shot. The one
+   exception is the document treatment in the table below: a slow travelling camera across the
+   paper.
 3. **Geometry is deliberately simple.** Boxes, cylinders, cones, lathe shapes, simple extrusions. No
    photoreal surface work, no grime, no surface detail that exists only to look expensive. Nobody
    mistakes it for a photograph, and that is the point: the craft is not in the model, so time spent
@@ -158,12 +159,14 @@ that only works in one of them is a failed shot.
 is the same size in both ratios: 9:16 fills top to bottom, and 16:9 shows more of the town either
 side of it.
 
-**What went wrong before.** The camera distance was computed as a width fit, `radius / tan(hfov / 2)`
-where `hfov` is the horizontal field of view. In a 16:9 frame that pulls the camera close and the
-subject overflows the height, which reads as full. In a 9:16 frame the same number pulls the camera
-back, because `hfov` is narrow in a tall frame, and the subject lands at roughly 54 percent of the
-frame height with empty margins above and below. That is the "it does not fill the scene" the owner
-saw. The fix is in `poseFor()` in `renderer/scenes/padmanabhaswamy/index.html` and it is one line.
+**What is wrong in the shipped code.** `fitDistance()` in
+`renderer/styles/padmanabhaswamy-toy/index.html` returns
+`Math.max(halfW / tan(hfov / 2), halfH / tan(vfov / 2))`: the maximum of a width fit and a height
+fit. In a tall frame the width fit wins, the camera pulls back, and the subject lands at about half
+the frame height with empty margins above and below. That is the "it does not fill the scene" the
+owner saw. The fix is one line: fit the height and let the width crop, `halfH / tan(vfov / 2)` times
+a margin of about 1.04. It is **not** applied here, because `renderer/` is shipped exactly as it ran
+tonight. Apply it, then run the test below.
 
 ### The acceptance test, measured, not assumed
 
@@ -183,10 +186,10 @@ Two treatments, and each shot is one of them. Getting this backwards is the most
 
 | Shot content | Treatment |
 | --- | --- |
-| The court order of 2011 | **Slideshow.** The document itself, held in frame and moved slowly, no invented 3D around it. |
-| The temple registers that the auditor read | **Slideshow.** The page, or the register as an object, held and moved. |
-| The auditor's report | **Slideshow.** The report, held and moved. |
-| The newspaper estimates of the value | **Slideshow.** The cutting itself, held and moved. |
+| The court order of 2011 | **Slideshow.** A slow travelling camera across the paper itself, no invented 3D around it. |
+| The temple registers that the auditor read | **Slideshow.** A slow travelling camera across the page, or across the register as an object. |
+| The auditor's report | **Slideshow.** A slow travelling camera across the report. |
+| The newspaper estimates of the value | **Slideshow.** A slow travelling camera across the cutting itself. |
 | Everything else: the temple, the town, the street, the tank, the chambers, the door, the objects | **Render.** Real 3D that moves: the camera moves and something inside the frame moves too. |
 
 Read that table the right way round: the slideshow treatment is for those four document subjects and
@@ -194,63 +197,74 @@ nothing else. Every other shot is a rendered set. A document shot is not an excu
 with a slow push over it in place of a built set, and a built set is not an excuse to hold a static
 frame.
 
-## The layout
+## The layout, measured
 
-The film is set in the real place, so the compound has to read as itself to someone from
-Thiruvananthapuram.
+From the survey shipped with the renderer, `renderer/styles/padmanabhaswamy-toy/SURVEY.md`, pulled
+with Overpass on 19 December 2026. Metres computed at this latitude: 1 degree latitude is 111,320 m,
+1 degree longitude 109,780 m.
 
-- A walled rectangular compound with the temple mass at the centre, the seven-tier gopuram rising
-  over the eastern entrance, the approach street running east from it between rows of shops, the
-  Padmatheertham tank to the north-east of the gate, and the town blocks packed around the walls.
-- The gopuram is broad and slightly flared, seven tiers over a tall granite plinth, roughly 35 m to
-  the finials. The plinth is about 9 m. It is the only warm, gold-crested mass in the frame.
-- The street is a working market street: stalls and awnings on both sides, the gate building at the
-  temple end, the crowd in one colour.
-- Inside, the chambers are one row of six identical modules, open to the front, so the whole run
-  reads as a system rather than six rooms.
+| Element | OSM id | Size | Where it sits |
+| --- | --- | --- | --- |
+| Sri Padmanabhaswamy Temple compound | relation 1650471 | 215 m east-west by 157 m north-south | centre 8.48275, 76.94388 |
+| Padmatheertha tank | way 28188008 | 151 m by 76 m | centre 8.48329, 76.94574: 204 m east and 59 m north of the compound centre; its west edge about 20 m from the compound's east edge |
+| East Fort gate | way 1418125299 | 40 m by 10 m | centre 8.48279, 76.94728: 372 m east and 3 m north of the compound centre |
+| East Fort | way 87394427 | 122 m by 14 m | the east side |
+| Temple street | way 28188023 | 171 m long, 4 m wide | runs east from the compound to the gate |
+| Temple parking | way 315268834 | 32 m by 89 m | south-west of the compound |
 
-**Where the numbers come from.** The layout was measured from OpenStreetMap and set against the
-surveyed plan in `references/map-of-the-temple.jpg`, which is a CC0 reproduction of the temple's own
-lay-out drawing. The metre values in this brief are the ones the scene is built to. The full
-OpenStreetMap measurement table is not reproduced here; if a figure matters, re-measure it from the
-map in `references/` and from OpenStreetMap, and where the scene and the survey disagree, the survey
-wins.
+The correction that matters: **the tank is not due east of the sanctum.** It sits north-east, 204 m
+east and 59 m north of the compound centre, between the compound and the gate. The gate is what
+lines up east of the sanctum. Build that arrangement, not "the tank opposite the east entrance".
+
+The gopuram the scene builds is about 80 m to the finial, eight tiers over a 54 m plinth: it is the
+tallest thing in every frame it is in, and it is the only warm, gold-crested mass.
+
+The internal arrangement follows the CC0 plan credited in
+`renderer/styles/padmanabhaswamy-toy/CREDITS.md` and reproduced in
+`references/map-of-the-temple.jpg`: four corner towers, the outer enclosure, the second ring, the
+sanctum with its mandapams, and the east entrance with its steps. The rule for anyone building it: **OSM gives position and size, the CC0 plan gives the internal
+arrangement only, and if the two ever conflict OSM wins on position.**
+
+The scene as it ships: shot 01, 0.0 to 3.5 s, up the approach street to the East Fort gate, crowd on
+both pavements, buses on the road, a slow push in. Shot 02, 3.5 to 10.0 s, the compound from above,
+drifting, the tank at frame left.
 
 ## The renderer
 
-`renderer/` holds the code. The scenes are 3D scene files written as code: geometry, materials,
-camera and text in one file, with three.js doing the drawing. A small renderer drives a headless
-Chrome frame by frame, screenshots each frame, and hands the frames to ffmpeg to encode an MP4.
+`renderer/` is the renderer that produced tonight's clips, shipped as it ran. Its own
+`README-SAMPLE.md` is the documentation; the short version:
 
 ```bash
 cd renderer
-npm install                                   # three and playwright-core
-node core/render/render-video.mjs scenes/padmanabhaswamy/index.html \
-     --aspect 9:16 --fps 30 --duration 10 --out out/ten-seconds-9x16.mp4
+npm install
+node core/render/render-video.mjs styles/padmanabhaswamy-toy/index.html \
+     --aspect 9:16 --fps 24 --duration 10 --out ./out/sample-916.mp4
+node core/render/render-video.mjs styles/padmanabhaswamy-toy/index.html \
+     --aspect 16:9 --fps 24 --duration 10 --out ./out/sample-169.mp4
 ```
 
+- **Preview single frames without encoding:**
+  `TARGET=styles/padmanabhaswamy-toy/index.html ASPECT=9:16 QS="aa=0" OUTD=/tmp/frames node core/scripts/preview-frames.mjs 1.5 6.0`
 - **Entry point:** `renderer/core/render/render-video.mjs`. First argument is the scene HTML, or a
-  style name under `scenes/`.
-- **Output:** an MP4 at the requested aspect, 1080×1920 or 1920×1080 at scale 1. `--webp` and
-  `--poster` write previews; `--frame-dir` writes resumable JPEG frames for a long render.
+  style name under `styles/`.
+- **Output:** an MP4 at the requested aspect, 1080×1920 or 1920×1080 at scale 1.
+- **Cost:** the renderer is CPU-bound at about 1.6 s per frame at 1080×1920, so a 240-frame pass is
+  roughly six minutes. `--time-budget N` stops a pass after N seconds and can be re-run to continue
+  from the frames already on disk; it reports `partial` and `nextFrame`.
 - **Dependencies:** Node 18 or newer, `three` and `playwright-core` (both in `package.json`), a local
-  Chrome or Chromium for playwright to drive, and `ffmpeg` on the PATH. Nothing else. `npm install`
-  is the whole setup.
-- **Determinism:** the renderer seeks the scene clock per frame and screenshots, so the same input
-  gives the same frames. Do not treat screenshot timing as a sync source.
-- **The cut** is derived from the narration timings in `renderer/scenes/padmanabhaswamy/timings.json`
-  and the `PLAN` array in the scene file. Each `PLAN` entry is one shot: which set, where the camera
-  stands, which register it belongs to, and its weight inside a narration unit. Weights are per unit,
-  so changing one moves every shot in that line.
+  Chrome or Chromium for playwright to drive, and `ffmpeg` on the PATH. `npm install` is the whole
+  setup.
+- **The scene:** `renderer/styles/padmanabhaswamy-toy/index.html`, one file, both ratios, with
+  `?aspect=9:16` or `?aspect=16:9` choosing the frame. Nothing about framing, signage or captions is
+  baked for one ratio.
 
 ### Vendored code and fonts
 
 The renderer core is from `doorlessai/explainer-video` (MIT, Copyright (c) 2026 Crazy Mei), vendored
-at commit `47369c4ae24036b039a5edf14ee260b03a516355` and copied as-is: the renderer, the browser
-launcher, the static server and the runtime. Three.js r170 is vendored with it, plus the
-EffectComposer, RenderPass and SSAOPass addons. Noto Sans Telugu is bundled for the Telugu captions
-(SIL Open Font License 1.1). Every licence text is in `renderer/licences/`. The copyright headers in
-the vendored files are intact and must stay intact.
+and copied as-is: the renderer, the browser launcher, the static server, the runtime and the preview
+script. Its copyright headers are intact and must stay intact. Three.js r170 comes from npm.
+Noto Sans Telugu is bundled at `renderer/core/runtime/fonts/` for the Telugu captions, under the SIL
+Open Font License 1.1, whose text is beside it.
 
 ## The status page
 
