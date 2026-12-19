@@ -93,6 +93,8 @@ its licence for every scene.
 from them for that.
 
 - **They are not plates.** Nothing in `references/` is cut into the film. Every shot is built.
+- **Where a frame and the colour rules disagree, the rules win.** Several frames carry red roof tiles
+  on the buildings beside the temple. No red goes in the film, so those roofs are built grey or slate.
 - **Use only the frames the shot needs.** The set is a menu, not a checklist.
 - **The renderer's tower still has to be rebuilt.** The frames show a Dravidian gopuram: a square,
   tapering, storeyed tower with straight-sided tiers, horizontal cornices and carved bands, and a
