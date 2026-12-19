@@ -1,3 +1,9 @@
+> **Build ten seconds first. Do not build the whole film.**
+>
+> Render the first ten seconds only, as a sample, and hand that back before anything else. The point
+> is to see whether the look follows this brief before anyone spends a day on the other forty shots.
+> Nothing else gets built until those ten seconds are approved.
+
 # The 3D look of the Padmanabhaswamy vaults film — build brief
 
 This is a build brief for the 3D look of one film. It is written to be followed by a 3D artist or by
